@@ -1,0 +1,100 @@
+name: Daily Horizon Summary
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 08:00 Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'News collection window (hours)'
+        default: '24'
+        type: choice
+        options:
+          - '24'
+          - '48'
+          - '72'
+
+concurrency:
+  group: horizon-pages
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: '0.11.26'
+      - name: Restore previous digests
+        shell: bash
+        run: |
+          mkdir -p docs/_posts data/summaries
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch --depth=1 origin gh-pages
+            if git cat-file -e FETCH_HEAD:_posts 2>/dev/null; then
+              git archive FETCH_HEAD _posts | tar -x -C docs
+            fi
+            if git cat-file -e FETCH_HEAD:_horizon_history 2>/dev/null; then
+              git archive FETCH_HEAD _horizon_history | tar -x -C docs
+              cp -a docs/_horizon_history/. data/summaries/
+            fi
+          fi
+      - name: Install dependencies
+        run: uv sync --locked
+      - name: Generate digest
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          HOURS: ${{ inputs.hours || '24' }}
+          TZ: Asia/Shanghai
+        run: |
+          if [ -z "$DEEPSEEK_API_KEY" ]; then
+            echo "::error::Set DEEPSEEK_API_KEY in repository Actions Secrets"
+            exit 1
+          fi
+          cp data/config.github.json data/config.json
+          uv run horizon --hours "$HOURS"
+          test -n "$(find docs/_posts -maxdepth 1 -name '*.md' -print -quit)"
+      - name: Archive and generate indexes
+        run: |
+          mkdir -p docs/_horizon_history
+          cp -a data/summaries/. docs/_horizon_history/
+          bash scripts/pages-language-index.sh
+      - name: Preserve daily archives
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docs
+          publish_branch: gh-pages
+          keep_files: true
+          enable_jekyll: true
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Build Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./docs
+          destination: ./_site
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
