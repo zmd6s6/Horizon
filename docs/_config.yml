@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
 title: Horizon · 个人情报日报
-description: 软件研发、人工智能与产业资讯
+description: 国内外要闻、财经、产业、科技与商业
 baseurl: "/Horizon" # the subpath of your site, e.g. /blog
 url: "https://zmd6s6.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 

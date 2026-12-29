@@ -1,0 +1,25 @@
+---
+layout: null
+title: Horizon · 个人情报日报
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="每天跟踪国内国际、经济产业与前沿科技的个人新闻门户">
+<link rel="stylesheet" href="{{ '/assets/css/portal.css' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="Horizon 中文日报" href="{{ '/feed-zh.xml' | relative_url }}">
+<script src="{{ '/assets/js/portal.js' | relative_url }}" defer></script>
+</head>
+<body>
+<header class="masthead"><div class="wrap bar"><a class="brand" href="{{ '/' | relative_url }}"><span class="mark">H</span><span>Horizon <small>个人情报日报</small></span></a><nav><a href="{{ '/feed-zh.xml' | relative_url }}">RSS 订阅</a><a href="https://github.com/zmd6s6/Horizon">GitHub</a></nav></div></header>
+<main class="wrap" id="portal">
+<section class="hero"><div><p class="eyebrow">每日新闻 · 08:00 北京时间</p><h1>今日世界</h1><p class="lede">跟踪全球动态，聚焦有长期价值的变化。</p></div><div class="date-box"><label for="edition">日报日期</label><select id="edition">{% assign editions = site.posts | where: "lang", "zh" %}{% for post in editions %}<option value="{{ post.url | relative_url | escape }}">{{ post.date | date: "%Y-%m-%d" }}</option>{% endfor %}</select><a id="full-edition" href="#">完整日报</a></div></section>
+<div class="overview"><span id="daily-count">正在读取日报</span><span>AI 辅助筛选 · 阅读原始来源核实</span></div>
+<section aria-label="新闻分类"><div id="filters" class="filters" role="group" aria-label="按领域筛选"></div></section>
+<section aria-label="新闻列表" id="news" class="news" aria-live="polite"><p class="empty">正在加载新闻…</p></section>
+<noscript><p>请开启 JavaScript 使用分类浏览，或直接阅读历史日报。</p><ul>{% for post in editions %}<li><a href="{{ post.url | relative_url }}">{{ post.date | date: "%Y-%m-%d" }}</a></li>{% endfor %}</ul></noscript>
+</main>
+<footer class="wrap footer"><span>Horizon · 信息来自公开来源，由 DeepSeek 辅助整理。</span><a href="{{ '/configuration' | relative_url }}">配置说明</a></footer>
+</body></html>

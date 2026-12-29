@@ -3,6 +3,15 @@ name: Daily Horizon Summary
 on:
   schedule:
     - cron: '0 0 * * *' # 08:00 Asia/Shanghai
+  push:
+    branches: [main]
+    paths:
+      - 'data/config.github.json'
+      - 'profiles/**'
+      - 'docs/index.html'
+      - 'docs/assets/css/portal.css'
+      - 'docs/assets/js/portal.js'
+      - '.github/workflows/daily-summary.yml'
   workflow_dispatch:
     inputs:
       hours:
@@ -51,6 +60,7 @@ jobs:
         run: uv sync --locked
       - name: Generate digest
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           HOURS: ${{ inputs.hours || '24' }}
           TZ: Asia/Shanghai

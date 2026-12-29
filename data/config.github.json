@@ -10,23 +10,47 @@
     "languages": [
       "zh"
     ],
-    "analysis_concurrency": 3,
-    "enrichment_concurrency": 2
+    "analysis_concurrency": 5,
+    "enrichment_concurrency": 3
   },
   "processing": {
     "profiles_dir": "profiles",
-    "default_profile": "tech-news",
+    "default_profile": "engineering-news",
     "profile_settings": {
-      "tech-news": {
-        "threshold": 7,
+      "domestic-news": {
+        "threshold": 6,
         "topic_dedup": true
       },
-      "tech-blog": {
-        "threshold": 7,
-        "topic_dedup": false
+      "world-news": {
+        "threshold": 6,
+        "topic_dedup": true
       },
-      "finance-news": {
-        "threshold": 8,
+      "macro-news": {
+        "threshold": 6,
+        "topic_dedup": true
+      },
+      "market-news": {
+        "threshold": 6,
+        "topic_dedup": true
+      },
+      "industry-news": {
+        "threshold": 6,
+        "topic_dedup": true
+      },
+      "ai-news": {
+        "threshold": 6,
+        "topic_dedup": true
+      },
+      "engineering-news": {
+        "threshold": 6,
+        "topic_dedup": true
+      },
+      "frontier-news": {
+        "threshold": 6,
+        "topic_dedup": true
+      },
+      "business-news": {
+        "threshold": 6,
         "topic_dedup": true
       }
     }
@@ -37,114 +61,249 @@
         "type": "user_events",
         "username": "karpathy",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "repo_releases",
         "owner": "vllm-project",
         "repo": "vllm",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "repo_releases",
         "owner": "sgl-project",
         "repo": "sglang",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "repo_releases",
         "owner": "triton-lang",
         "repo": "triton",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "trending",
         "enabled": true,
         "category": "github-trending",
-        "profile": "tech-news"
+        "profile": [
+          "ai-news",
+          "engineering-news",
+          "frontier-news"
+        ]
       },
       {
         "type": "repo_releases",
         "owner": "llvm",
         "repo": "llvm-project",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "engineering-news"
       },
       {
         "type": "repo_releases",
         "owner": "spring-projects",
         "repo": "spring-boot",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "engineering-news"
       },
       {
         "type": "repo_releases",
         "owner": "Kitware",
         "repo": "CMake",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "engineering-news"
       },
       {
         "type": "repo_releases",
         "owner": "modelcontextprotocol",
         "repo": "servers",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       }
     ],
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 20,
-      "min_score": 150,
-      "profile": "tech-news"
+      "fetch_top_stories": 18,
+      "min_score": 100,
+      "profile": [
+        "ai-news",
+        "engineering-news",
+        "frontier-news",
+        "business-news"
+      ]
     },
     "rss": [
+      {
+        "name": "国内时政 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E4%B8%AD%E5%9B%BD%20%E6%94%BF%E7%AD%96%20OR%20%E5%9B%BD%E5%8A%A1%E9%99%A2%20OR%20%E5%85%A8%E5%9B%BD%E4%BA%BA%E5%A4%A7%20OR%20%E6%B0%91%E7%94%9F%20OR%20%E9%87%8D%E5%A4%A7%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "domestic-news",
+        "category": "domestic-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "国际局势 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E5%9B%BD%E9%99%85%E5%B1%80%E5%8A%BF%20OR%20%E5%A4%96%E4%BA%A4%20OR%20%E5%9C%B0%E7%BC%98%E6%94%BF%E6%B2%BB%20OR%20%E8%81%94%E5%90%88%E5%9B%BD%20OR%20%E5%9B%BD%E9%99%85%E5%86%B2%E7%AA%81)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "world-news",
+        "category": "world-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "宏观经济 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E5%A4%AE%E8%A1%8C%20OR%20%E7%BE%8E%E8%81%94%E5%82%A8%20OR%20%E9%80%9A%E8%83%80%20OR%20GDP%20OR%20%E8%B4%A7%E5%B8%81%E6%94%BF%E7%AD%96%20OR%20%E8%BF%9B%E5%87%BA%E5%8F%A3%20OR%20%E4%BA%BA%E6%B0%91%E5%B8%81%E6%B1%87%E7%8E%87)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "macro-news",
+        "category": "macro-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "金融投资 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(A%E8%82%A1%20OR%20%E6%B8%AF%E8%82%A1%20OR%20%E6%81%92%E7%94%9F%E7%A7%91%E6%8A%80%20OR%20%E7%BE%8E%E8%82%A1%20OR%20%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%20%E8%B4%A2%E6%8A%A5%20OR%20%E7%A7%91%E6%8A%80%E8%82%A1)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "market-news",
+        "category": "market-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "产业发展 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E5%82%A8%E8%83%BD%20OR%20%E9%94%82%E7%94%B5%E6%B1%A0%20OR%20%E6%96%B0%E8%83%BD%E6%BA%90%20OR%20%E5%8D%8A%E5%AF%BC%E4%BD%93%20OR%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%20OR%20%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "industry-news",
+        "category": "industry-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "人工智能 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E5%A4%A7%E6%A8%A1%E5%9E%8B%20OR%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20%E6%A8%A1%E5%9E%8B%20OR%20AI%20Agent%20OR%20MCP%20OR%20AI%E7%BC%96%E7%A8%8B)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "ai-news",
+        "category": "ai-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "软件研发 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(C%2B%2B%20OR%20Qt%20OR%20Java%20Spring%20OR%20%E6%95%B0%E6%8D%AE%E5%BA%93%20OR%20%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%20OR%20Kubernetes%20OR%20%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "engineering-news",
+        "category": "engineering-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "前沿科技 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E8%88%AA%E5%A4%A9%20OR%20%E6%96%B0%E6%9D%90%E6%96%99%20OR%20%E6%A0%B8%E8%81%9A%E5%8F%98%20OR%20%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%20OR%20%E9%87%8D%E5%A4%A7%E7%A7%91%E7%A0%94%E6%88%90%E6%9E%9C%20OR%20%E5%A4%AA%E7%A9%BA%E6%8E%A2%E7%B4%A2)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "frontier-news",
+        "category": "frontier-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "商业趋势 · 新闻检索",
+        "url": "https://news.google.com/rss/search?q=(%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%20OR%20%E5%88%9B%E4%B8%9A%20OR%20%E4%BC%81%E4%B8%9A%E6%88%98%E7%95%A5%20OR%20%E5%95%86%E4%B8%9A%E5%8C%96%20OR%20%E6%96%B0%E6%B6%88%E8%B4%B9%20OR%20%E4%BC%81%E4%B8%9A%E5%87%BA%E6%B5%B7)%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "business-news",
+        "category": "business-news",
+        "fetch_limit": 12
+      },
+      {
+        "name": "国内 · 政府与权威媒体",
+        "url": "https://news.google.com/rss/search?q=((site%3Agov.cn%20OR%20site%3Anews.cn%20OR%20site%3Apeople.com.cn)%20(%E6%94%BF%E7%AD%96%20OR%20%E5%8F%91%E5%B8%83%20OR%20%E6%B0%91%E7%94%9F))%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "domestic-news",
+        "category": "domestic-news",
+        "fetch_limit": 8
+      },
+      {
+        "name": "全球 · 国际英文新闻",
+        "url": "https://news.google.com/rss/search?q=((diplomacy%20OR%20international%20relations%20OR%20United%20Nations)%20(Reuters%20OR%20AP%20OR%20BBC))%20when%3A3d&hl=en-US&gl=US&ceid=US:en",
+        "enabled": true,
+        "profile": "world-news",
+        "category": "world-news",
+        "fetch_limit": 8
+      },
+      {
+        "name": "市场 · 中国科技与产业",
+        "url": "https://news.google.com/rss/search?q=((%E6%81%92%E7%94%9F%E7%A7%91%E6%8A%80%20OR%20%E6%B8%AF%E8%82%A1%E7%A7%91%E6%8A%80%20OR%20%E4%B8%AD%E5%9B%BD%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8)%20(%E8%B4%A2%E6%8A%A5%20OR%20%E4%B8%9A%E7%BB%A9%20OR%20%E7%9B%91%E7%AE%A1%20OR%20%E5%87%BA%E6%B5%B7))%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "market-news",
+        "category": "market-news",
+        "fetch_limit": 8
+      },
+      {
+        "name": "产业 · 储能与制造",
+        "url": "https://news.google.com/rss/search?q=((%E5%82%A8%E8%83%BD%20OR%20%E7%94%B5%E6%B1%A0%20OR%20%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA)%20(%E9%87%8F%E4%BA%A7%20OR%20%E8%AE%A2%E5%8D%95%20OR%20%E6%94%BF%E7%AD%96%20OR%20%E6%8A%80%E6%9C%AF))%20when%3A3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "enabled": true,
+        "profile": "industry-news",
+        "category": "industry-news",
+        "fetch_limit": 8
+      },
       {
         "name": "Simon Willison",
         "url": "https://simonwillison.net/atom/everything/",
         "enabled": true,
-        "category": "ai-tools",
-        "profile": "tech-news"
+        "category": "ai-news",
+        "profile": "ai-news",
+        "fetch_limit": 5
       },
       {
         "name": "vLLM Blog",
         "url": "https://vllm.ai/blog/rss.xml",
         "enabled": true,
-        "category": "llm-inference",
-        "profile": "tech-blog",
-        "content_extractor": "trafilatura"
+        "category": "ai-news",
+        "profile": "ai-news",
+        "content_extractor": "trafilatura",
+        "fetch_limit": 5
       },
       {
         "name": "Sean Goedecke",
         "url": "https://www.seangoedecke.com/rss.xml",
         "enabled": true,
-        "category": "software-engineering",
-        "profile": "tech-blog",
-        "content_extractor": "trafilatura"
+        "category": "engineering-news",
+        "profile": "engineering-news",
+        "content_extractor": "trafilatura",
+        "fetch_limit": 5
       },
       {
         "name": "Qt Blog",
         "url": "https://www.qt.io/blog/rss.xml",
         "enabled": true,
-        "category": "software-engineering",
-        "profile": "tech-news"
+        "category": "engineering-news",
+        "profile": "engineering-news",
+        "fetch_limit": 5
       },
       {
         "name": "Spring Blog",
         "url": "https://spring.io/blog.atom",
         "enabled": true,
-        "category": "software-engineering",
-        "profile": "tech-news"
+        "category": "engineering-news",
+        "profile": "engineering-news",
+        "fetch_limit": 5
       },
       {
         "name": "LLVM Blog",
         "url": "https://blog.llvm.org/index.xml",
         "enabled": true,
-        "category": "software-engineering",
-        "profile": "tech-blog"
+        "category": "engineering-news",
+        "profile": "engineering-news",
+        "fetch_limit": 5
+      },
+      {
+        "name": "BBC World",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "profile": "world-news",
+        "category": "world-news",
+        "fetch_limit": 8,
+        "enabled": true
+      },
+      {
+        "name": "NASA News Releases",
+        "url": "https://www.nasa.gov/news-release/feed/",
+        "profile": "frontier-news",
+        "category": "frontier-news",
+        "fetch_limit": 5,
+        "enabled": true
       }
     ],
     "reddit": {
@@ -187,7 +346,7 @@
       ]
     },
     "google_news": {
-      "enabled": true,
+      "enabled": false,
       "query": "恒生科技 OR 中国科技出海 OR 储能 OR 锂电池 OR 新能源",
       "language": "zh-CN",
       "country": "CN",
@@ -200,35 +359,86 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 20,
+    "max_items": 41,
+    "group_by": "profile",
     "profile_order": [
-      "tech-news",
-      "tech-blog",
-      "finance-news"
+      "domestic-news",
+      "world-news",
+      "macro-news",
+      "market-news",
+      "industry-news",
+      "ai-news",
+      "engineering-news",
+      "frontier-news",
+      "business-news"
     ],
     "category_groups": {
-      "finance": {
+      "domestic-news": {
+        "name": "国内时政",
         "limit": 5,
         "categories": [
-          "finance"
+          "domestic-news"
         ]
       },
-      "engineering": {
-        "limit": 7,
+      "world-news": {
+        "name": "国际局势",
+        "limit": 5,
         "categories": [
-          "software-engineering"
+          "world-news"
         ]
       },
-      "ai": {
-        "limit": 6,
+      "macro-news": {
+        "name": "宏观经济",
+        "limit": 5,
         "categories": [
-          "ai-tools",
-          "llm-inference"
+          "macro-news"
+        ]
+      },
+      "market-news": {
+        "name": "金融投资",
+        "limit": 5,
+        "categories": [
+          "market-news"
+        ]
+      },
+      "industry-news": {
+        "name": "产业发展",
+        "limit": 5,
+        "categories": [
+          "industry-news"
+        ]
+      },
+      "ai-news": {
+        "name": "人工智能",
+        "limit": 5,
+        "categories": [
+          "ai-news"
+        ]
+      },
+      "engineering-news": {
+        "name": "软件研发",
+        "limit": 5,
+        "categories": [
+          "engineering-news"
+        ]
+      },
+      "frontier-news": {
+        "name": "前沿科技",
+        "limit": 3,
+        "categories": [
+          "frontier-news"
+        ]
+      },
+      "business-news": {
+        "name": "商业趋势",
+        "limit": 3,
+        "categories": [
+          "business-news"
         ]
       }
     },
     "default_group": "other",
-    "default_group_limit": null
+    "default_group_limit": 1
   },
   "webhook": {
     "enabled": false,

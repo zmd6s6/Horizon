@@ -714,3 +714,10 @@ def test_feed_http_error_redacts_expanded_query_credentials(monkeypatch) -> None
     assert result.failures["Private"].startswith("HTTPStatusError:")
     assert "403" in result.failures["Private"]
     assert "s3cr3t-value" not in result.failures["Private"]
+
+def test_fetch_limit_caps_successful_recent_items():
+    feed = _THREE_ENTRIES.replace("Fri, 24 Apr 2026 12:00:00 GMT", "Thu, 23 Apr 2026 12:00:00 GMT", 1)
+    client = _make_feed_client(feed)
+    source = RSSSourceConfig(name="Test", url="https://example.com/feed.xml", fetch_limit=1)
+    result = asyncio.run(RSSScraper([source], client).fetch(_SINCE))
+    assert [item.title for item in result.items] == ["Item 2"]

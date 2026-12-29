@@ -210,6 +210,8 @@ class RSSScraper(BaseScraper):
         link_entries = _link_entries(response, link_base, feed.entries)
         pairs = zip(feed.entries, link_entries, strict=True)
         for ordinal, (entry, link_entry) in enumerate(pairs, start=1):
+            if source.fetch_limit is not None and len(result.items) >= source.fetch_limit:
+                break
             try:
                 published_at = self._parse_date(entry)
                 if not published_at or published_at < since:
