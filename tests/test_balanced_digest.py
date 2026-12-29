@@ -344,12 +344,17 @@ def test_publisher_completes_profile_order_without_changing_config() -> None:
     orchestrator = HorizonOrchestrator(config, SimpleNamespace())
 
     assert config.digest.profile_order == ["tech-news", "tech-blog"]
+    # Profiles are extensible; configured profiles must stay first and all
+    # remaining on-disk profiles must follow in deterministic order.
+    expected_remaining = sorted(
+        path.name
+        for path in Path("profiles").iterdir()
+        if (path / "profile.json").is_file()
+        and path.name not in config.digest.profile_order
+    )
     assert orchestrator.publisher.summarizer.profile_order == [
-        "tech-news",
-        "tech-blog",
-        "ai-creator",
-        "finance-news",
-        "flightsim-news",
+        *config.digest.profile_order,
+        *expected_remaining,
     ]
 
 
