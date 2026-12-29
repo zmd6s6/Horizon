@@ -1,727 +1,701 @@
 # Horizon 每日速递 - 2026-12-29
 
-> 从 145 条内容中筛选出 35 条重要资讯。
+> 从 146 条内容中筛选出 33 条重要资讯。
 
 ---
 
 **国内时政**
-1. [人工智能法草案提请全国人大常委会会议初次审议 草案共 6 章 81 条](#item-domestic-news-1) ⭐️ 7.0/10
-2. [往来港澳人才签注实施范围即日起扩大至全国，最长有效期五年](#item-domestic-news-2) ⭐️ 7.0/10
-3. [21 财经年终观澜展望 2027 年货币政策：延续宽松、更重实效](#item-domestic-news-3) ⭐️ 6.0/10
-4. [越南政府总理黎明兴与中国国务院总理李强举行会谈](#item-domestic-news-4) ⭐️ 6.0/10
-5. [朝鲜日报中文版报道前国务院总理朱镕基逝世](#item-domestic-news-5) ⭐️ 6.0/10
+1. [最高人民法院发布关于适用商标法时间效力的若干规定](#item-domestic-news-1) ⭐️ 6.0/10
+2. [“学位+急需高层次人才培养专项”将试点实施，国务院学位委员会印发试行管理办法](#item-domestic-news-2) ⭐️ 6.0/10
+3. [中国人权研究会发布 2026 年人权蓝皮书](#item-domestic-news-3) ⭐️ 6.0/10
 
 **国际局势**
-1. [特朗普称不签署 AI 芯片出口管制法案，但将允许其不经签署生效](#item-world-news-1) ⭐️ 7.0/10
-2. [塞尔维亚“学生名单”宣布总统选举获胜，初步数据显示候选人得票 83.7%](#item-world-news-2) ⭐️ 7.0/10
-3. [李强会见泰国总理阿努廷，条目未披露会谈细节](#item-world-news-3) ⭐️ 6.0/10
-4. [外交部：非洲之角事务特使胡长春出席中索建交 66 周年招待会](#item-world-news-4) ⭐️ 6.0/10
-5. [外交部敦促美方停止将经贸和科技问题政治化、武器化](#item-world-news-5) ⭐️ 6.0/10
+1. [普京承认俄巡航导弹进入芬兰领空，称系技术故障](#item-world-news-1) ⭐️ 7.0/10
+2. [李强在桂林会见泰国总理阿努廷](#item-world-news-2) ⭐️ 6.0/10
+3. [王毅出席 2026 年国际形势与中国外交研讨会并作主旨发言](#item-world-news-3) ⭐️ 6.0/10
+4. [联合国安理会将就古巴局势举行紧急会议](#item-world-news-4) ⭐️ 6.0/10
+5. [古特雷斯谴责美国对古巴军事打击 称违反国际法](#item-world-news-5) ⭐️ 6.0/10
 
 **宏观经济**
-1. [统计局最终核实 2025 年 GDP 现价总量为 1400573 亿元](#item-macro-news-1) ⭐️ 7.0/10
-2. [21 财经年终观澜称 2027 年货币政策将延续宽松、更重实效](#item-macro-news-2) ⭐️ 6.0/10
-3. [2025 年 GDP 最终核实现价总量 1400573 亿元，晚报称核实增长 5%](#item-macro-news-3) ⭐️ 6.0/10
-4. [特朗普称美联储是美国“最大且最危险的敌人”并呼吁降息](#item-macro-news-4) ⭐️ 6.0/10
-5. [管涛：政策工具箱完备，多管齐下增强外汇市场韧性](#item-macro-news-5) ⭐️ 6.0/10
+1. [报道称汇金类“平准基金”定位优化 央行再贷款作后盾](#item-macro-news-1) ⭐️ 6.0/10
+2. [报道称存储涨价放缓后电容和硅片或接力涨价](#item-macro-news-2) ⭐️ 6.0/10
+3. [管涛年终评论：政策工具箱完备，多管齐下增强外汇市场韧性](#item-macro-news-3) ⭐️ 6.0/10
+4. [央行 12 月 29 日开展 1030 亿元隔夜逆回购，操作利率 1.25%](#item-macro-news-4) ⭐️ 6.0/10
+5. [特朗普称美联储是美国“最大且最危险的敌人”](#item-macro-news-5) ⭐️ 6.0/10
 
 **金融投资**
-1. [财联社早报：标题提到纳指领涨美股、人工智能文件与泽连斯基和平表态，正文细节缺失](#item-market-news-1) ⭐️ 6.0/10
+1. [东方财富报道：深夜美股科技股普跌，哔哩哔哩跌超 8%](#item-market-news-1) ⭐️ 6.0/10
 
 **产业发展**
-1. [意大利 2028 年容量拍卖授出 12 吉瓦电池储能](#item-industry-news-1) ⭐️ 7.0/10
-2. [中国电建贵阳院与同济大学共建新能源结构工程技术研究中心](#item-industry-news-2) ⭐️ 6.0/10
-3. [报道称浙江人形机器人整机出货量占市场 50%，未披露统计口径与数据来源](#item-industry-news-3) ⭐️ 6.0/10
-4. [海辰储能参与的 1.2GWh 千安时级长时构网型储能项目并网](#item-industry-news-4) ⭐️ 6.0/10
-5. [湖北省经信厅称高端半导体真空设备企业华中总部落户武汉，企业名称尚未披露](#item-industry-news-5) ⭐️ 6.0/10
+1. [安徽公布电网侧独立新型储能清单：4 个项目入选、33 个进备选库，合计 3.36GW/9.81GWh](#item-industry-news-1) ⭐️ 7.0/10
+2. [48 吨储能柜以整柜搭乘铁路试运首列，经重庆—厦门转海运赴中东](#item-industry-news-2) ⭐️ 6.0/10
+3. [中创新航自贡基地首批储能电芯下线](#item-industry-news-3) ⭐️ 6.0/10
+4. [财联社早报：工信部称将做好光伏、锂电池产能调控，国家数据局研究促进词元供给政策](#item-industry-news-4) ⭐️ 6.0/10
+5. [报道称全钒液流储能产业链以“上海研发+云南制造”在滇中成型](#item-industry-news-5) ⭐️ 6.0/10
 
 **人工智能**
-1. [vLLM-Omni 宣布 Day-0 支持 Sand.ai 482B 参数 MAGI-2 音视频生成模型](#item-ai-news-1) ⭐️ 7.0/10
-2. [agent-sprite-forge：用 Agent skills 生成 2D 游戏美术与可玩游戏](#item-ai-news-2) ⭐️ 6.0/10
-3. [开源项目 Moltskin-Browser 登上 GitHub 日榜，面向 AI Agent 的指纹浏览器](#item-ai-news-3) ⭐️ 6.0/10
-4. [BBC 报道香港资料外泄事故激增，专家分析 AI 代理对网络攻击的影响](#item-ai-news-4) ⭐️ 6.0/10
-5. [同花顺财经标题称 IBM、徐工集团与火山引擎共建供应链 Agent 评测体系](#item-ai-news-5) ⭐️ 6.0/10
+1. [Anthropic 移除 Claude Desktop 欺诈预防测试并将删除数据](#item-ai-news-1) ⭐️ 8.0/10
+2. [vLLM-Omni 支持 482B MAGI-2，NVFP4 路由专家峰值显存下降 84.01 GiB](#item-ai-news-2) ⭐️ 8.0/10
+3. [vime v0.4.0 发布：异步 rollout 扩至多节点并新增升腾 NPU 支持](#item-ai-news-3) ⭐️ 7.0/10
+4. [开源仓库 agent-sprite-forge 登上 GitHub 日榜：Agent 技能可生成 2D 游戏美术](#item-ai-news-4) ⭐️ 6.0/10
+5. [开源项目 agent-wechat 提供微信桌面、CLI、API 与 AI Agent 入口](#item-ai-news-5) ⭐️ 6.0/10
 
 **软件研发**
-1. [Linux man-pages 维护者称资金支持枯竭，项目暂停维护](#item-engineering-news-1) ⭐️ 8.0/10
-2. [OpenSSH 10.7 发布：修复数量空前，回应经典密码学不确定性](#item-engineering-news-2) ⭐️ 8.0/10
-3. [报道称 Ansible 官方 Galaxy 仓库遭入侵，12 月 7 日以来下载的集合需核查完整性](#item-engineering-news-3) ⭐️ 8.0/10
-4. [Qt 安全公告：Windows GDI 字体引擎加载 TrueType Collection 存在越界读漏洞（CVE-2026-124670）](#item-engineering-news-4) ⭐️ 7.0/10
-5. [Qt 披露字体渲染信息泄露漏洞 CVE-2026-124632](#item-engineering-news-5) ⭐️ 6.0/10
+1. [Linux man-pages 维护者称资金难以为继，无限期暂停维护](#item-engineering-news-1) ⭐️ 8.0/10
+2. [Lava 称 Ansible Galaxy 官方仓库遭入侵，建议核查 12 月 7 日以来下载的集合](#item-engineering-news-2) ⭐️ 7.0/10
+3. [研究者称寻回 Morris 蠕虫原始源代码，并在 archive.org 发布](#item-engineering-news-3) ⭐️ 6.0/10
+4. [Qt 公告：Qt Interface Framework 两个模型类存在内存破坏漏洞（CVE-2026-149248）](#item-engineering-news-4) ⭐️ 6.0/10
+5. [Qt 披露 CVE-2026-124632：字体渲染信息泄露漏洞影响 Qt GUI 模块](#item-engineering-news-5) ⭐️ 6.0/10
 
 **前沿科技**
-1. [NASA 发布 2026 年阿耳忒弥斯协定进展：签署国达 79 个](#item-frontier-news-1) ⭐️ 7.0/10
-2. [音乐节蚊虫叮咬偏好研究在 Hacker News 引发讨论，现有材料未含方法与结论](#item-frontier-news-2) ⭐️ 6.0/10
-3. [泰州两只新材料战新子基金完成注册，分别落户泰兴、兴化](#item-frontier-news-3) ⭐️ 6.0/10
+1. [NASA 称《阿尔忒弥斯协定》签署国增至 79 个，推动月球合作原则落地](#item-frontier-news-1) ⭐️ 7.0/10
+2. [荷兰音乐节现场横断面研究调查蚊虫叮咬偏好](#item-frontier-news-2) ⭐️ 6.0/10
+3. [日照举办海上商业航天发展论坛 聚焦产业链协同](#item-frontier-news-3) ⭐️ 6.0/10
 
 **商业趋势**
-1. [财新刊出 AI 企业出海专访：付费方与落地难点成议题](#item-business-news-1) ⭐️ 6.0/10
+1. [Humane 失败复盘在 Hacker News 引发讨论：AI 硬件的教训集中于产品与交付](#item-business-news-1) ⭐️ 6.0/10
 
 ---
 
 ## 国内时政
 
 <a id="item-domestic-news-1"></a>
-### [人工智能法草案提请全国人大常委会会议初次审议 草案共 6 章 81 条](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JNkFqaFhiRnFqTXViUmNmaHp5cnBDbWlVXzdJb0RlSHJGZDVub3l5bERoaDdFeVBBY1RhZVJQMjFjcUdPVXZiVS1zNUpKSFBZanNqbUhKTGoySVNkdDdTX29ZRjVEcWEt?oc=5) ⭐️ 7.0/10
+### [最高人民法院发布关于适用商标法时间效力的若干规定](https://news.google.com/rss/articles/CBMifkFVX3lxTE04NVNjYm5zcmNoTW9OT1duOThNSC1aeUR2UTFxSWh2TlpFUVBIWXo0dy1kSGNreEpMb0drQ2xWU1Mzc19GSHJjM3JLUzFjZnBRRERLT0pyTU01ajhqLVpiYV9WUWRnNFBYdENjU1NPTXZ1V1YtaTNsNmw4dzdmQQ?oc=5) ⭐️ 6.0/10
 
-据中国新闻网 2026 年 12 月 28 日报道，人工智能法草案已提请全国人大常委会会议初次审议，意味着该立法进入正式审议阶段。据中国日报网报道，草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共 6 章 81 条；东方财富网转载新华社的同题报道也确认了审议时间为 2026 年 12 月 28 日。草案具体条文、适用范围及后续审议安排，目前公开信息仍有限。
+据新华网报道，最高人民法院已发布《关于适用商标法时间效力的若干规定》。现有内容仅有标题，未披露发布日期、施行时间、适用范围及具体条款，规定的具体内容与效力范围尚待核实。
 
-rss · 国内时政 · 新闻检索 · 12月28日 02:41
+rss · 国内 · 政府与权威媒体 · 12月29日 02:20
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://cn.chinadaily.com.cn/a/202612/28/WS6b31f9c5e4b0e14252fd38fc.html">人 工 智 能 法 草 案 提 请 全 国 人 大 常 委 会 会 议 初 次 审 议 - 中 国 日报网</a></li>
-<li><a href="https://finance.eastmoney.com/a/202612283965427194.html">人 工 智 能 法 草 案 提 请 全 国 人 大 常 委 会 会 议 初 次 审 议 _ 东方财富网</a></li>
+**「影响」** 该规定对在审案件、法律检索及企业商标事务的实际影响，取决于其对商标法新旧衔接的具体安排；在文本细节公开前，无法评估。
 
-</ul>
-</details>
-
-**标签**: `#人工智能法`, `#全国人大常委会`, `#立法初审`, `#科技治理`, `#政策法规`
+**标签**: `#最高人民法院`, `#商标法`, `#司法解释`, `#法律时间效力`, `#法治政策`
 
 ---
 
 <a id="item-domestic-news-2"></a>
-### [往来港澳人才签注实施范围即日起扩大至全国，最长有效期五年](https://news.google.com/rss/articles/CBMi9gJBVV95cUxPT3pzNVpVNzVJencwQVBtUG9fdkVYZk1Pc0lXb1FTakI4V09IZGVTeUlSWUxsbGx1ZzdWOEFBRVhIcjI2cWVDVV9HcFNvT3hhc0tESy1QdmhobUNFaG9GRzNxZG9nSXJwMTB2X01ZeG1zU1REVnhqWVRWRmFpbzBobm9oVklvb3N0NEpBVzZPRU9KaTZVZm5oV3dNYWJ4WXdRdkJ2V3pCcmFKLUE1Zm5xbjZIRGJZSDZ4Q01wZGR6ZFNtRlZXckM3bGR0WWN0WndtQVNLR3lvMENBZFBmZXgyaWxmZGxpNVIteWZ4UmRvZzBqdHBwSEdIdFVXQlZqVVR3YUNWa2ZlM3pJR1YyRFcxZjVQTlBtcjdCcGdvaExYZ3NkdWhCVGZfbjRCR1NwZklURHRDZF80STQ0aFJiamNmbU9FVHlLcl93RXRVRWNObi1OeW0yd25RX2JVZkI1MzhnRVJPZFdnS1RuSllsVnU5REJOR3o2UQ?oc=5) ⭐️ 7.0/10
+### [“学位+急需高层次人才培养专项”将试点实施，国务院学位委员会印发试行管理办法](https://news.google.com/rss/articles/CBMickFVX3lxTE53cHpYQlNTQ2N2MGdsOGVWWmtDRWZxR3M0ZmNlLXJRbjR0dUU0dXZlV0hOc0NyZ1RzMFFHWm5TczJfV0M1dTF1MHRySjZZOTZJRHpLajBFZzdLRmlXSk53cTEwTVEzRmZwVlkyck00TUZNdw?oc=5) ⭐️ 6.0/10
 
-国家出入境管理局 12 月 28 日发布公告，自 2026 年 12 月 28 日起，在前期试点基础上将面向六类人才的往来港澳人才签注政策实施范围扩大至全国。符合条件的六类人才可单独或同时申请往来香港、澳门人才签注，向公安机关出入境管理机构申请有效期 5 年、3 年或 1 年的多次签注。持签注在有效期内可不限次数往来港澳，每次在港澳停留不超过 30 天。
+国务院学位委员会近日印发《“学位+急需高层次人才培养专项”管理办法（试行）》，提出试点实施“学位+急需高层次人才培养专项”。办法明确，“学位+专项”学生须为牵头单位在籍学生，主要从已录取新生中遴选；达到条件的毕业生在获得学历证书、学位证书的同时，可获得由牵头单位与联合培养单位共同颁发的急需高层次人才培养专项证书。现有公开信息尚未披露试点的具体时间、范围和规模。
 
-rss · 国内时政 · 新闻检索 · 12月28日 06:24
+rss · 国内 · 政府与权威媒体 · 12月28日 22:14
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261228-%E6%9D%A5%E5%BE%80%E6%B8%AF%E6%BE%B3%E4%BA%BA%E6%89%8D%E7%AD%BE%E6%B3%A8-%E4%B8%AD%E5%9B%BD%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%89%A9%E5%A4%A7%E8%87%B3%E5%85%A8%E5%9B%BD-%E6%9C%80%E9%95%BF%E4%BA%94%E5%B9%B4">来 往 港 澳 人 才 签 注 中 国 即 日 起 扩 大 至 全 国 最 长 五 年</a></li>
-<li><a href="https://www.nia.gov.cn/n897453/c1833368/content.html">中华 人 民 共和 国 出入境 管 理 局 关于 全 面实施 往 来 港 澳 人 才 签 注 政策的公告</a></li>
-<li><a href="https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60426381/%E5%9B%BD%E5%AE%B6%E5%87%BA%E5%85%A5%E5%A2%83%E7%AE%A1%E7%90%86%E5%B1%80-%E5%BE%80%E6%9D%A5%E6%B8%AF%E6%BE%B3%E4%BA%BA%E6%89%8D%E7%AD%BE%E6%B3%A8%E5%AE%9E%E6%96%BD%E8%8C%83%E5%9B%B4%E5%8D%B3%E6%97%A5%E8%B5%B7%E6%89%A9%E5%A4%A7%E8%87%B3%E5%85%A8%E5%9B%BD">国 家 出入境 管 理 局 ： 往 来 港 澳 人 才 签 注 实施范围 即 日 起 扩 大 至 全 国</a></li>
+<li><a href="https://politics.people.com.cn/n1/2026/1229/c461001-40859482.html">“学位+急需高层次人才培养专项”将试点实施（政策解读） --时政--人民...</a></li>
+<li><a href="https://www.moe.gov.cn/jyb_xwfb/s5147/202612/t20261228_1463976.html">学位+急需高层次人才培养专项”管理办法（试行）》印发 - 中华人民共和...</a></li>
+<li><a href="https://education.news.cn/20261229/62c761afc6024e15a5d7af49bc0db44d/c.html">“学位+急需高层次人才培养专项”将试点实施-新华网</a></li>
 
 </ul>
 </details>
 
-**标签**: `#港澳`, `#人才签注`, `#出入境政策`, `#国家移民管理`, `#政策调整`
+**标签**: `#教育政策`, `#学位制度`, `#高层次人才培养`, `#试点实施`, `#政策解读`
 
 ---
 
 <a id="item-domestic-news-3"></a>
-### [21 财经年终观澜展望 2027 年货币政策：延续宽松、更重实效](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMFhFeDFWeDdFYUw0cnVlbDF3MDQ2R2lSQmVOeUpqRnZaOTBiWUdHRXI1VzNzMjhGSEM0cWNxVUVyalFKOE5lZXJIWm5Mal9XX00ycGUwN09BQjB3NkwwWlFLSWczM0tTdVlsanV0RzNBQTNlQmQ5Y1JzZEtnd0dZdzFJUQ?oc=5) ⭐️ 6.0/10
+### [中国人权研究会发布 2026 年人权蓝皮书](https://news.google.com/rss/articles/CBMickFVX3lxTFBwdENUeHdCMjYwVEdwUzhxamYwQlV3T01ZUXZEdmZIeXQ1aEhDdUFTZkVpT0tmN3VMeExVUHR0TW9JRkprTUZEcExoQ1RBbVBZeUZpd3hhSmJQb0doYlR2eGVKRkJwcXpGRlpJa2tHNDF4Zw?oc=5) ⭐️ 6.0/10
 
-21 财经 12 月 28 日发布“中国经济·年终观澜”文章，标题称 2027 年货币政策将延续宽松、更重实效。公开可见内容仅有标题，报道未给出具体政策工具、实施时点或测算依据，相关判断属媒体展望，尚无法从该文核实。此前 12 月 9 日至 10 日举行的中央经济工作会议在部署 2027 年经济工作时提出，要实施适度宽松的货币政策。
+据新华社等媒体 12 月 28 日报道，中国人权研究会组织编写的《中国人权事业发展报告（2026）》（人权蓝皮书）已于近日正式发布。这是该会自 2011 年以来发布的第 16 部人权蓝皮书，报告由 1 篇总报告、7 个专栏和附录组成，称以数据和案例展现 2025 年我国人权事业的最新进展。目前公开报道摘要未列出具体结论和主要数据。
 
-rss · 国内时政 · 新闻检索 · 12月28日 17:19
+rss · 国内 · 政府与权威媒体 · 12月28日 22:13
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://m.21jingji.com/article/20261211/herald/3601b1c27a13cfdbdf8b5833b9556838.html">重磅 会 议 再提“稳市机制”！ 从六大热词透视 2027 年 A股主线 - 21财 经</a></li>
-<li><a href="https://news.cctv.com/2026/12/11/ARTIXR3EgHIwtaASa0HCmPl1261211.shtml">焦点访谈｜把握好六个重大问题 中 央 经 济 工 作 会 议 释放重磅 政 策 信号</a></li>
-<li><a href="https://xuexi.voc.com.cn/news/202612/34481758.html">中 央 经 济 工 作 会 议 在北京举行 习近平发表重要讲话 - 头条 - 湖南学习平台</a></li>
+<li><a href="https://news.cctv.com/2026/12/28/ARTIwIli4qDa219MXLHPGiUO261228.shtml">中国人权研究会发布《中国人权事业发展报告（2026）》_新闻频道_央视...</a></li>
+<li><a href="https://china.chinadaily.com.cn/a/202612/28/WS6b3244f7e4b0e14252fd3be4.html">中国人权研究会发布《中国人权事业发展报告（2026）》 - 中国日报网</a></li>
+<li><a href="http://www3.xinhuanet.com/20261228/956aeac5f8dc4ac2b0cd89ac5b379a32/c.html">中国人权研究会发布《中国人权事业发展报告（2026）》-新华网</a></li>
 
 </ul>
 </details>
 
-**标签**: `#货币政策`, `#宏观政策`, `#2027年展望`, `#宽松取向`, `#待核实`
-
----
-
-<a id="item-domestic-news-4"></a>
-### [越南政府总理黎明兴与中国国务院总理李强举行会谈](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQMEpLVzBpMGVxUzRaNkdyNG5fRUEtNFZLeTVTcW9vXzhxTzJYdm5STWlwbWtGSFBueGpneF8wUDFPVUxndGlGbE1HQVE2WXZEbmsyblFrYnlNUXBWdkdDbHdYQWdOWmI0U1ZoNGtqT1lRMkM5aFpBZktYSGpvUTFRLXVtZktycEtxY3ZMN1VNU2g5Wk55QlBIckswLWhGcm1CY3FDVzBvT3lqRGVXcGl1dDJPUk1GN3REeTVwNXFXNUt4cEVSdEdzZGV2YU1WY21WNkhVZ1o1b2NnSmVrVVBxRUh1Yl92RWFqNHFsRUl4Y3M2djliTnBfS01tQ213R3N3ZjBtU1ExZUVIalhkX3lMUWhlRzNjNUg5UFNIbDVPMm5iUFFLUUhhOWxscFAtRlBrdjN2MWdSTjA0Unl6SC1GeFBvNUcwZGtPM1FjUWRpVFNCeE9mTjR2eFNqVjJ3TkhaR2FHZlRXVWFRZElfWnRuV2pCT1U5dkpu?oc=5) ⭐️ 6.0/10
-
-据越南通讯社 12 月 29 日报道，越南政府总理黎明兴与中国国务院总理李强举行会谈。Vietnam.vn 报道称，黎明兴已结束访华工作行程返回河内，并接受越南与中国共同担任 2027—2028 年 MLC 联合主席，这是越南首次担任该角色。新华社 12 月 28 日报道，李强在南宁表示，中方愿发挥两国陆海相连优势，进一步融合产业链和供应链，促进共同发展。
-
-rss · 国内时政 · 新闻检索 · 12月29日 00:46
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.vietnam.vn/en/thu-tuong-le-minh-hung-ve-toi-ha-noi-ket-thuc-tot-dep-chuyen-cong-tac-tai-trung-quoc">Prime Minister Le Minh Hung has returned to Hanoi, successfully...</a></li>
-<li><a href="https://chinaview.cn/20261228/98780a1a66044f478f67677ff83714e1/c.html">Chinese premier calls for common development with Vietnam -Xinhua</a></li>
-
-</ul>
-</details>
-
-**标签**: `#中越关系`, `#高层外交`, `#总理会谈`, `#信息有限`
-
----
-
-<a id="item-domestic-news-5"></a>
-### [朝鲜日报中文版报道前国务院总理朱镕基逝世](https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2NudjJnZFR3R0dOY0JnT2EyZ3hBX2lhMzNPX2NYdFF2NUJZczJ3Tkx1VTl0LXVJRVh0czlWMi10VGFhWGE4RWlkTU1kWFJMQ09zRnFDWkNMQS1uOEJVUG8wQkhXdW1qaWV6cEZlQ04wbVg0LVpPWDBLek5aX1JIUmFaZUsxcFU4TGo3ZHBhU1dIUQ?oc=5) ⭐️ 6.0/10
-
-朝鲜日报中文版 12 月 28 日经 Google News RSS 推送的标题称，中国前国务院总理朱镕基逝世；该条目未提供逝世时间、地点或官方讣告细节。其他检索结果显示，朱镕基于 2026 年 8 月 12 日在北京去世，官方讣告称享年 98 岁，部分媒体则报道为 97 岁。
-
-rss · 国内时政 · 新闻检索 · 12月28日 21:10
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://radiofreeasia-rfa-mandarin-prod.web.arc-cdn.net/mandarin/zhengzhi/2026/08/13/china-zhu-rongji-reform-and-opening-up-state-owned-enterprise-reform-gao-yu/">朱 镕 基 逝 世 讣 告 罕见赞其“敢说真话” – 普通话主页</a></li>
-<li><a href="https://video.creaders.net/2026/08/12/3035718.html">官 宣！ 朱 镕 基 去 世 讣 告 暗藏玄机-万维视频-万维读者网（电脑版）</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Death_of_Zhu_Rongji">Death of Zhu Rongji - Wikipedia</a></li>
-<li><a href="https://www.thedailystar.net/news/world/news/ex-chinese-pm-zhu-rongji-dies-aged-97-4246456">Ex-Chinese PM Zhu Rongji dies aged 97 | The Daily Star</a></li>
-<li><a href="https://www.newindianexpress.com/world/2026/Aug/12/ex-chinese-premier-zhu-rongji-architect-of-growth-dies-of-illness-at-97">Ex-Chinese Premier Zhu Rongji , architect of growth, dies of illness at 97</a></li>
-
-</ul>
-</details>
-
-**标签**: `#人事变动`, `#中国政府`, `#经济改革`, `#待核实`, `#媒体报道`
+**标签**: `#人权`, `#年度报告`, `#中国人权研究会`, `#权威发布`, `#公共政策`
 
 ---
 
 ## 国际局势
 
 <a id="item-world-news-1"></a>
-### [特朗普称不签署 AI 芯片出口管制法案，但将允许其不经签署生效](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
+### [普京承认俄巡航导弹进入芬兰领空，称系技术故障](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
 
-美国总统特朗普 2026 年 12 月 27 日表示，他不会签署一项对 AI 芯片出口施加更严格限制的法案，称其“没有必要”，并认为该法案会“严重损害”美中关系；但他同时表示不会否决，将允许该法案不经其签署成为法律。路透社报道称，这一表态逆转了他三天前所持的立场。
+俄罗斯总统普京在与芬兰总统斯图布通话后，承认一枚俄罗斯巡航导弹上周进入芬兰领空，并将此事归因于技术故障；据 BBC 报道，普京还承认俄方对此负有“责任”。路透社称，俄芬两国均确认了上述说法。
 
-rss · BBC World · 12月28日 08:29
+rss · BBC World · 12月28日 20:03
+
+**「已知与未知」** 目前公开报道未披露涉事导弹型号、进入领空的具体时间与地点，也未包含芬方调查结论或后续处置措施。普京的表态仅将原因归于技术故障，芬方回应与事件的进一步处理仍有待观察。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation">Trump says he will not veto bill to toughen controls on AI chip exports</a></li>
-<li><a href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo">Trump says he will not sign bill that puts tight limits on AI ...</a></li>
-<li><a href="https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/">Trump will not sign China AI chip bill but will let it become ...</a></li>
+<li><a href="https://www.bbc.com/news/articles/c9m223jg817po">Putin admits Russian cruise missile entered Finnish airspace</a></li>
+<li><a href="https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/">Russia&#x27;s Putin admits Finland missile incursion, blames ...</a></li>
+<li><a href="https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/">Putin tells Finnish president Russian missile entered its ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#美国政治`, `#中美关系`, `#AI芯片出口管制`, `#特朗普`, `#出口管制`
+**标签**: `#俄罗斯`, `#芬兰`, `#领空侵犯`, `#北约`, `#巡航导弹`
 
 ---
 
 <a id="item-world-news-2"></a>
-### [塞尔维亚“学生名单”宣布总统选举获胜，初步数据显示候选人得票 83.7%](https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
+### [李强在桂林会见泰国总理阿努廷](https://news.google.com/rss/articles/CBMidkFVX3lxTE8walp1aE5UcW9rR0lnUVlVMEgtLXNtRnBmeE1yNl9HbC1JZjc5SThESmZtZnZVZ3ZMQV84Y2FsUXNHSGkwQUpSTXgxUTFLYklzeW9US2lhQ2REclNsYTZaOVBGT0JBeDl2RWloMWF1LW16SzBFb0E?oc=5) ⭐️ 6.0/10
 
-2026 年 12 月 27 日，塞尔维亚举行总统选举。由学生主导的“学生名单”（Student List）运动宣布其候选人拉多米尔·萨伊契奇（Radomir Saičić）获胜；BBC 报道称，民调机构 CRTA 的初步数据显示他获得 83.7%的选票，得票率超过 80%。这一结果目前基于初步数据，尚非官方最终计票确认。
-
-rss · BBC World · 12月28日 03:10
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_Serbian_presidential_election">2026 Serbian presidential election - Wikipedia</a></li>
-<li><a href="https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi">Radomir Saicic Wins Serbia&#x27;s Presidency by Landslide ...</a></li>
-<li><a href="https://www.bbc.co.uk/news/articles/cw2447qzr0vro">Serbia&#x27;s student-led movement declares victory in ... - BBC</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Serbia`, `#presidential election`, `#Student List`, `#Radomir Saičić`, `#preliminary results`
-
----
-
-<a id="item-world-news-3"></a>
-### [李强会见泰国总理阿努廷，条目未披露会谈细节](https://news.google.com/rss/articles/CBMidkFVX3lxTE8walp1aE5UcW9rR0lnUVlVMEgtLXNtRnBmeE1yNl9HbC1JZjc5SThESmZtZnZVZ3ZMQV84Y2FsUXNHSGkwQUpSTXgxUTFLYklzeW9US2lhQ2REclNsYTZaOVBGT0JBeDl2RWloMWF1LW16SzBFb0E?oc=5) ⭐️ 6.0/10
-
-一则标注发布日期为 2026 年 12 月 29 日的简短条目显示，中国国务院总理李强会见泰国总理阿努廷；该条目未交代会见的时间、地点、议题或成果，具体细节尚待核实。可查的公开报道显示，双方此前于 2026 年 7 月 20 日在北京举行会谈，并于 11 月 13 日在曼谷举行会谈。这些此前会谈的记录不能替代对本次会见具体内容的核实。
+据中国外交部消息，2026 年 12 月 28 日，国务院总理李强在广西桂林会见来华共同主持澜沧江－湄公河合作第五次领导人会议的泰国总理阿努廷。李强表示，今年中泰两国领导人交往密切，体现双边关系高水平，彰显“中泰一家亲”的深厚情谊。此前，阿努廷于 2026 年 7 月对中国进行正式访问，李强于 11 月 13 日在曼谷同阿努廷举行会谈。
 
 rss · 国际局势 · 新闻检索 · 12月29日 01:04
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://lahore.china-consulate.gov.cn/chn/zgxw/202611/t20261113_12059161.htm">李 强 同 泰 国 总 理 阿 努 廷 会 谈 _中华人民共和 国 驻拉合尔 总 领事馆</a></li>
-<li><a href="https://my.china-embassy.gov.cn/zgxw/202607/t20260720_11986692.htm">李 强 同 泰 国 总 理 阿 努 廷 会 谈</a></li>
-<li><a href="https://www.chinanews.com.cn/gn/2026/11-14/10731877.shtml">李 强 同 泰 国 总 理 阿 努 廷 会 谈 -中新网</a></li>
+<li><a href="https://www.mfa.gov.cn/wjdt_674879/gjldrhd_674881/202612/t20261228_12087621.shtml">李强会见泰国总理阿努廷_中华人民共和国外交部</a></li>
+<li><a href="https://www.mfa.gov.cn/zyxw/202611/t20261113_12059161.shtml">李强同泰国总理阿努廷会谈 — 中华人民共和国外交部</a></li>
+<li><a href="https://kr.china-embassy.gov.cn/chn/xwxx/202612/t20261228_12087621.htm">李强会见泰国总理阿努廷_中华人民共和国驻大韩民国大使馆</a></li>
 
 </ul>
 </details>
 
-**标签**: `#中国外交`, `#泰国`, `#中泰关系`, `#高层会晤`
+**标签**: `#中国外交`, `#中泰关系`, `#高层会晤`, `#李强`, `#阿努廷`
+
+---
+
+<a id="item-world-news-3"></a>
+### [王毅出席 2026 年国际形势与中国外交研讨会并作主旨发言](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xcjRlVjVRSURpVEN4bmVEZUFWTmxqNEpHaURPV3lHNF80ZlptQi0wbnlKT1lSS01rOVhjaXRNcE85ckNMbFRHNGFVTVIzb2pTemNBbFRGSUUteTJzaDdPM3owTlA?oc=5) ⭐️ 6.0/10
+
+新京报标题称，王毅出席 2026 年国际形势与中国外交研讨会并作主旨发言；俄罗斯卫星通讯社报道称，12 月 29 日，中共中央政治局委员、外交部长王毅在北京出席该研讨会开幕式并发表演讲。现有材料未提供更多发言内容及会议细节。
+
+rss · 国际局势 · 新闻检索 · 12月29日 06:16
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://sputniknews.cn/20261229/1074867237.html">sputniknews.cn/20261229/1074867237.html</a></li>
+
+</ul>
+</details>
+
+**标签**: `#中国外交`, `#王毅`, `#国际形势研讨会`, `#新闻标题`, `#待核实`
 
 ---
 
 <a id="item-world-news-4"></a>
-### [外交部：非洲之角事务特使胡长春出席中索建交 66 周年招待会](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnFoMVV5bTZveHR5SEE0TUZ4dnFkcldjTWRqdDRneVJDclFMZG1sM0ttbUZ4MlVxRVg5Y3Y3dVVheWRCSEdvcUp0di00Rm9lcUVjelR2ckQ2TW53Z01zcVVEMmtjOGhzV2ZJZUdqYWJzMWF4TU1laEdKVEdtY3hsa3ZFNUc?oc=5) ⭐️ 6.0/10
+### [联合国安理会将就古巴局势举行紧急会议](https://news.google.com/rss/articles/CBMid0FVX3lxTE5maTdpVkVmM3BSUU5ob0xvdGFRZ0pKRV9CVTJDV2VrSUcwdk1od1BEXzZvMWZoRGN3RWNMTHlGUDRNUmdnUVd2SzAwY0swb1hSd1lzU09Dd3hTby1IMmFPMWh2OGUzN2lUM2lVT3FqYXp3dGM1UlN3?oc=5) ⭐️ 6.0/10
 
-中国外交部网站 2026 年 12 月 28 日发布消息，外交部非洲之角事务特使胡长春出席中国与索马里建交 66 周年招待会。该发布仅以标题形式说明活动性质，未披露招待会时间、地点、出席人员、双方表态及是否有具体成果，相关细节尚待核实。此类场合此前已有先例：2026 年 6 月 29 日，胡长春应邀出席索马里驻华使馆举办的索马里独立 66 周年招待会并致辞（来源：外交部）；2026 年 4 月 14 日，他访问埃塞俄比亚，会见埃塞外交国务部长伯哈努等官员。
+新华社报道称，联合国安理会将就古巴局势举行紧急会议。观察者网和香港 01 援引俄方发言人的通报称，此次会议应中国和俄罗斯要求召开，起因是美国对古巴发动军事袭击；香港 01 还称会议定于当地时间 12 月 29 日上午 10 时举行，讨论美国对古巴动武问题。新华社简讯未提供会议时间、发起方及古巴局势的具体细节。
 
-rss · 国际局势 · 新闻检索 · 12月28日 09:51
-
-**「实际影响」** 这属于外交系统负责非洲之角事务的特使所开展的常规对外交往；外交部公开消息未提及签署文件、合作成果或后续安排。依据现有公开信息，尚无法判断此次活动对中索关系带来何种具体改变。
+rss · 国际局势 · 新闻检索 · 12月29日 01:31
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.focac.org.cn/zfgx/zzjw/202607/t20260702_11956149.htm">外 交 部 非 洲 之 角 事 务 特 使 胡 长 春 出席 索 马 里 独立 66 周 年 招 待 会</a></li>
-<li><a href="https://rr.786382457.workers.dev/wjdt_674879/sjxw_674887/202604/t20260415_11892268.shtml">外 交 部 非 洲 之 角 事 务 特 使 胡 长 春 访问埃塞俄比亚_ 中 华人民共和 国 外 交 部</a></li>
+<li><a href="https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_29_914357.shtml">应 中 俄 要 求 ， 联 合 国 安 理 会 将召开涉 古 巴 问题 紧 急 会 议</a></li>
+<li><a href="https://global.hk01.com/%E5%8D%B3%E6%97%B6%E5%9B%BD%E9%99%85/60426726/%E7%BE%8E%E5%86%9B%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E5%BA%94%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82-29%E6%97%A5%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE">美军袭 古 巴 ｜ 联 合 国 安 理 会 应 中 俄 要 求 29日召开 紧 急 会 议 | 香港01</a></li>
 
 </ul>
 </details>
 
-**标签**: `#中索关系`, `#非洲之角`, `#外交招待会`, `#特使外交`, `#中国外交部`
+**标签**: `#联合国安理会`, `#古巴`, `#紧急会议`, `#国际安全`, `#新华社`
 
 ---
 
 <a id="item-world-news-5"></a>
-### [外交部敦促美方停止将经贸和科技问题政治化、武器化](https://news.google.com/rss/articles/CBMid0FVX3lxTE1aNFo4R2h1NU1IYmhMRDl6MkxFY092ZWNidF9CbXMtYWVXQzFkTXUxZE1TQWVhNWxFNUpoSXdoLU1udjYtSkJGSlptZFdidzRoTFhBMW0ydDViM1BWdnM2azU3VEFDTWdlN29VdFJaWkZ6MExualh3?oc=5) ⭐️ 6.0/10
+### [古特雷斯谴责美国对古巴军事打击 称违反国际法](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LamtNZEk3S2gxTkdSTW01QmpFQXYycnRwS2ZMWnV2QlRsTXkwUUprYW9KOVVyZVMyWjFVaDY0V296RVhJN0ZPWWJJRHNBUkNYR09aRXNtckVDbzZENkxKWGdjRzhGdHRn?oc=5) ⭐️ 6.0/10
 
-2026 年 12 月 28 日，新华网发布消息称，中国外交部敦促美方停止将经贸和科技问题政治化、武器化。外交部官网同日发布的内容还称，中方“再次敦促”美方停止上述做法，不得推动法案落地实施，否则中方“必将坚决反制”；检索到的公开内容未说明相关法案名称、具体措施及美方回应。
+中国新闻网一则标题称联合国秘书长谴责美国袭击古巴；俄罗斯卫星通讯社 12 月 28 日报道称，秘书长古特雷斯表示美方对古巴的军事打击违反国际法，《人民日报》报道还称他呼吁各方保持最大克制、避免进一步军事行动，并敦促美古在充分尊重国际法基础上通过对话及和平方式解决分歧。2026 年 5 月，古巴外长与古特雷斯会晤时已谴责美国对古巴的军事威胁，并请求联合国协助防止可能发生的军事侵略和武力威胁。现有材料未披露此次袭击的时间、地点、规模、伤亡及美方回应，相关细节仍待核实。
 
-rss · 国际局势 · 新闻检索 · 12月28日 13:50
+rss · 国际局势 · 新闻检索 · 12月28日 22:27
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.mfa.gov.cn/fyrbt_673021/202612/t20261228_12087380.shtml">2026 年 12 月 28...</a></li>
+<li><a href="https://sputniknews.cn/20261228/1074860567.html">联 合 国 秘 书 长 ： 谴 责 美 国 袭 击 古 巴 - 2026年12月28日, 俄罗斯卫星通讯社</a></li>
+<li><a href="https://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200509.html">国 际社会 谴 责 美 国 对 古 巴 的军事行动（ 国 际视点）</a></li>
+<li><a href="https://m.gmw.cn/2026-05/27/content_1304472825.htm">古 巴 外长与 联 合 国 秘 书 长 举行会晤 谴 责 美 国 对古军事威胁</a></li>
 
 </ul>
 </details>
 
-**标签**: `#中美关系`, `#外交表态`, `#经贸科技摩擦`, `#中国外交部`, `#待核实`
+**标签**: `#联合国秘书长`, `#古巴`, `#美国`, `#国际安全`, `#待核实`
 
 ---
 
 ## 宏观经济
 
 <a id="item-macro-news-1"></a>
-### [统计局最终核实 2025 年 GDP 现价总量为 1400573 亿元](https://news.google.com/rss/articles/CBMirgFBVV95cUxNekJrSnJHaWlZd2IxUWpVaFhUbGJpblQxeGxaVnVJM0F0UjVMcTBtZWlEd05ROG50RERERzZWTjUwNmF1Q19NR20yaGlHTUFWWDF2cGczR0dIU2YwRDhjLVBmdDBKTUNvRlJhTF8zUGo2SDdZZEVwenp6N1phbF9ieVpWQ0kwa3NlbFUxNHY2RzZnR0d6LWFRUGRfRnh4XzVzam9ELUkzWEZIbTZIS2c?oc=5) ⭐️ 7.0/10
+### [报道称汇金类“平准基金”定位优化 央行再贷款作后盾](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FRENiRHJ2aGFKU2t1aFYwQ1pZT3dNRGxGV2xtMzhFQVhTSHA1ZnJoeHNRb3lVU2ZsZ3lzTlphRklfTGZqOVYxa0dKbHpUVzZxTzFwNlNpSGVjUXpxTVBnNQ?oc=5) ⭐️ 6.0/10
 
-2026 年 12 月 28 日，国家统计局发布 2025 年国内生产总值最终核实公告，现价总量为 1400573 亿元。北京日报报道了这一结果；现有材料未披露同比增速，也未给出与初步核算数相比的修订幅度。
+12 月 29 日，同花顺财经一篇报道的标题称，中央汇金类“平准基金”定位得到优化，并以央行再贷款作为后盾，但该报道未附正文，政策文件、再贷款规模、期限与利率等关键细节均未核实。搜索结果显示，12 月 24 日央行行长潘功胜与证监会主席吴清讨论了两项资本市场支持工具的使用及中央汇金类“平准基金”功能优化；同日央行公告次日开展 2000 亿元 1 年期 MLF 操作，而当月有 4000 亿元 MLF 到期，中期流动性净投放为零。
 
-rss · 宏观经济 · 新闻检索 · 12月28日 11:49
-
-**「背景」** 国家统计局表示，此次最终核实依据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等开展。
-
-**「影响」** 该数据确定了 2025 年 GDP 的年度最终核实总量；在缺乏初步核算数和修订幅度的情况下，尚无法判断此次核实对年度经济总量描述的具体调整方向与规模。
+rss · 宏观经济 · 新闻检索 · 12月29日 04:58
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.guancha.cn/ZhengZhi/2026_12_28_914236.shtml">国 家 统 计 局 ：经 最 终 核 实 ， 2025 年 GDP现价 总 量为 1400573 亿 元</a></li>
+<li><a href="https://news.10jqka.com.cn/20261229/c683372933.shtml">汇金类平准基金定位优化 央行再贷款作后盾</a></li>
 
 </ul>
 </details>
 
-**标签**: `#中国GDP`, `#宏观经济数据`, `#国民经济核算`, `#GDP终核`, `#统计发布`
+**标签**: `#货币政策`, `#央行再贷款`, `#平准基金`, `#资本市场稳定`, `#中国宏观`
 
 ---
 
 <a id="item-macro-news-2"></a>
-### [21 财经年终观澜称 2027 年货币政策将延续宽松、更重实效](https://news.google.com/rss/articles/CBMigwFBVV95cUxNMFhFeDFWeDdFYUw0cnVlbDF3MDQ2R2lSQmVOeUpqRnZaOTBiWUdHRXI1VzNzMjhGSEM0cWNxVUVyalFKOE5lZXJIWm5Mal9XX00ycGUwN09BQjB3NkwwWlFLSWczM0tTdVlsanV0RzNBQTNlQmQ5Y1JzZEtnd0dZdzFJUQ?oc=5) ⭐️ 6.0/10
+### [报道称存储涨价放缓后电容和硅片或接力涨价](https://news.google.com/rss/articles/CBMickFVX3lxTE5iQ0VyaVR2NlBwZWp0OFNSV1pRVkZfbnJLMU9ERHMxeHpUdXNKY1FzcTI5UG9GSTVXeGVyN0kybXpVQ3RuOS00RU5nNlI1bGVVbzl2VUNPMEJaa2xXT1NCYUduMEY2VUFZeVpwX3FjaVBEdw?oc=5) ⭐️ 6.0/10
 
-21 财经“中国经济·年终观澜”文章以“2027 年货币政策将延续宽松，更重实效”为题，但该稿目前仅有标题，未见正文中的利率、降准降息时点、社融或信贷增速等具体数据，具体政策表述与依据尚待核实。相关报道中，有专家把中央经济工作会关于 2027 年货币政策的部署解读为总量“适度宽松”与结构“优化金融供给”相统一，并称降准降息时点仍待观察；另据该搜索结果，自 2024 年以来，中央经济工作会已连续 3 年将货币政策定调为“适度宽松”。
+上海有色金属网 2026 年 12 月 29 日刊文提出，存储芯片涨价放缓后，AI 相关通胀未必随之退潮，电容和硅片可能成为下一轮涨价环节。该文目前仅见标题，未给出价格、涨幅或统计区间，所谓“接力涨价”仍属推测。此前行业报道将 2026 年存储涨价归因于 AI 服务器对 DRAM、NAND 的需求分别达到普通服务器的 8 倍和 3 倍，以及三星、SK 海力士、美光等头部厂商的产能控制或转移。
 
-rss · 宏观经济 · 新闻检索 · 12月28日 17:19
+rss · 宏观经济 · 新闻检索 · 12月29日 05:21
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.cls.cn/detail/2559019">专家解读 中 央 经 济 工作会议：降准降息时点仍待 观 察 2027 ...</a></li>
-<li><a href="https://finance.eastmoney.com/a/202612123953938791.html">积极有为宏 观 政 策 支持 实 体 经 济 高质量发展 _ 东方 财 富网</a></li>
+<li><a href="https://www.sohu.com/a/993628575_121838582">2026一文看懂产业链：存储芯片本轮涨价能走多远？</a></li>
+<li><a href="https://news.qq.com/rain/a/20260323A0676C00">2026年半导体涨价已成常态，谁在狂欢？谁在承压？_腾讯新闻</a></li>
 
 </ul>
 </details>
 
-**标签**: `#货币政策`, `#中国宏观`, `#宽松取向`, `#前瞻判断`, `#待核实`
+**标签**: `#通胀`, `#存储芯片`, `#电容`, `#硅片`, `#供应链`
 
 ---
 
 <a id="item-macro-news-3"></a>
-### [2025 年 GDP 最终核实现价总量 1400573 亿元，晚报称核实增长 5%](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SSElWQ3ozRktFb3BERENZNWZpTllNeVE4SmlXX0VOOHpJS3VWNlkxTEtqNnVQbERIaW12VnBCYkdBbDJUU1NxYUtqY3hTUXJRLUFkUFFUeC1ENTEwak52VkhCQWtVdw?oc=5) ⭐️ 6.0/10
+### [管涛年终评论：政策工具箱完备，多管齐下增强外汇市场韧性](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMGZSR0pqczkwMDlnVllITWRYeFlscjhyNlF0a2dNZlh0TjAwN1Z3QkhtejFib1A3dFF0MlE2TjNvNHR4ZGdJWVYyRXJUeDBDX2xBRDRzbWIxUXB4ZGI0VzhEblVrUENJdFp5TjJ6Z29rLVJqb0dOS1V1TVJNakx5Ug?oc=5) ⭐️ 6.0/10
 
-国家统计局 2026 年 12 月 28 日发布公告，经最终核实，2025 年国内生产总值现价总量为 1,400,573 亿元。东方财富当日晚报标题称，2025 年 GDP 核实增长 5%。该晚报还提到外交部回应美国法案，但未披露法案名称、回应内容以及 5%增速的具体统计口径，相关细节仍待核实。
+《经济参考报》2026 年 12 月 29 日刊发“经参思享汇·年终智见”文章，华福证券首席经济学家管涛提出，政策工具箱完备，多管齐下增强外汇市场韧性。相关报道提及，中央经济工作会议提出“保持人民币汇率在合理均衡水平上基本稳定”，中国人民银行党委会议表示要“防范汇率短期超调风险”。目前可获取的来源仅提供标题及片段，文中具体政策工具和论证细节尚待核实。
 
-rss · 宏观经济 · 新闻检索 · 12月28日 19:53
+rss · 宏观经济 · 新闻检索 · 12月29日 00:34
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.guancha.cn/ZhengZhi/2026_12_28_914236.shtml">国 家 统 计 局 ：经 最 终 核 实 ， 2025 年 GDP 现价总量为1400573亿元</a></li>
+<li><a href="http://www.jjckb.cn/20261229/f8609996397c40b39d6b15c6e5a98d1f/c.html">经参思享汇·年终智见丨华福证券首席经济学家管涛：政策工具箱完备 多...</a></li>
+<li><a href="https://news.qq.com/rain/a/20261229A07T6A00">经参思享汇·年终智见丨华福证券首席经济学家管涛：政策工具箱完备 多...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#中国GDP`, `#宏观经济`, `#外交部`, `#美法案`, `#待核实`
+**标签**: `#外汇市场`, `#汇率`, `#宏观政策`, `#经济学家评论`, `#人民币汇率`
 
 ---
 
 <a id="item-macro-news-4"></a>
-### [特朗普称美联储是美国“最大且最危险的敌人”并呼吁降息](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1ampzWGlHQWhSenFFbjFNMG9CcXJwM2cwZHFSemxoNkRfdTJ3dkxtanBKNUxvQ2xUUDdpVGJrUlQ0NGhGbXFtQjZyZkFLM20zSG5fNEZzMWEwMUt5SldId0hzbw?oc=5) ⭐️ 6.0/10
+### [央行 12 月 29 日开展 1030 亿元隔夜逆回购，操作利率 1.25%](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KRnVJekxSSnJuQWt1ZklKR2hjREM1WTF6UjJfZm1BU3EzRnlCOENZb0JFM0Vhemw1WkVfOHZZQjJ2XzR5ZEFPQTVob3M4YlV4bGVZc3l5aGxMTFlURFFHODExQjd0Zw?oc=5) ⭐️ 6.0/10
 
-据多家媒体报道，当地时间 12 月 27 日，美国总统特朗普在其社交平台 Truth Social 发文称，美联储——而非中国、俄罗斯或其他任何国家——才是美国“最大且最危险的敌人”。他同时再次抨击美联储加息的做法，并公开呼吁降息。相关报道提及美联储 12 月 9 日的年内最后一次议息会议，但现有源内容仅为标题，缺少具体言论全文与议程细节，需以官方原文后续核实。
+中国人民银行 2026 年 12 月 29 日公告，以固定利率、数量招标方式开展 1030 亿元隔夜逆回购操作，全额满足一级交易商需求，操作利率为 1.25%，与上期持平。当日有 560 亿元隔夜逆回购和 4000 亿元 14 天期逆回购到期，按此计算，公开市场净回笼 3530 亿元。
 
-rss · 宏观经济 · 新闻检索 · 12月28日 12:37
+rss · 宏观经济 · 新闻检索 · 12月29日 02:06
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsswc5135502.shtml">特朗普称美联储是美国“最危险的敌人”，再次呼吁降息</a></li>
-<li><a href="https://news.qq.com/rain/a/20261228A0B2KR00">特朗普：美联储是美国“最大、最危险的敌人”_腾讯新闻</a></li>
-<li><a href="https://www.orientaldaily.com.my/news/international/2026/12/28/873291">危险程度胜过中国或俄罗斯 特朗普指美联储是美国“最大”敌人 | 国际 | ...</a></li>
+<li><a href="https://news.qq.com/rain/a/20261229A08Q6800">12月29日人民银行开展1030亿元隔夜逆回购操作_腾讯新闻</a></li>
+<li><a href="https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml">12月29日央行开展1030亿元隔夜逆回购操作-中新网</a></li>
+<li><a href="https://www.ifnews.com/article/2026/12/29/898306.html">央行：12月29日开展了1030亿元隔夜逆回购操作_国际金融报社</a></li>
 
 </ul>
 </details>
 
-**标签**: `#美联储`, `#货币政策`, `#央行独立性`, `#特朗普`, `#美国宏观政策`
+**标签**: `#央行`, `#公开市场操作`, `#逆回购`, `#流动性`, `#货币政策`
 
 ---
 
 <a id="item-macro-news-5"></a>
-### [管涛：政策工具箱完备，多管齐下增强外汇市场韧性](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMGZSR0pqczkwMDlnVllITWRYeFlscjhyNlF0a2dNZlh0TjAwN1Z3QkhtejFib1A3dFF0MlE2TjNvNHR4ZGdJWVYyRXJUeDBDX2xBRDRzbWIxUXB4ZGI0VzhEblVrUENJdFp5TjJ6Z29rLVJqb0dOS1V1TVJNakx5Ug?oc=5) ⭐️ 6.0/10
+### [特朗普称美联储是美国“最大且最危险的敌人”](https://news.google.com/rss/articles/CBMiakFVX3lxTFB4TFlEbkxDLXN5YTN6UE1ZZkRrLVc1dFBIMFQ4N09PZ282ZTQtLXU2V2k4c0c2SDUzSlhuLVZEbDItVGdxTXJjOHJiUmxGNXhEdkwzQVdrdDdYMGd2QVFaZlFELVNKV0xkSWc?oc=5) ⭐️ 6.0/10
 
-经济参考报 12 月 29 日刊发的“经参思享汇·年终智见”文章援引华福证券首席经济学家管涛观点称，外汇政策工具箱完备，有必要用多种手段加强外汇市场韧性，但文中没有介绍有哪些具体工具；文章还提到，中央经济工作会议已连续多年提出“保持人民币汇率在合理均衡水平上的基本稳定”。管涛回顾 2026 年时称，外汇市场呈现“美元强、人民币更强”的走势，原因是中国出口增长超预期、贸易顺差扩大带来的支持，强于美元走强和中美负利差扩大的压力。展望 2027 年，他认为研判人民币汇率需从内外两个维度把握，内部变量是国内经济基本面，重点关注扩内需政策的效果。
+大河财立方报道称，特朗普将美联储称为美国“最大的敌人”。据法新社等媒体报道，特朗普当地时间 12 月 28 日（周日）在其社交平台 Truth Social 上发文称，美联储而非中国、俄罗斯或其他任何国家，才是美国“最大且最危险的敌人”，并再次敦促美联储降息。报道还称，他批评美联储的利率政策损害美国财富与经济发展，要求将美国利率降至全球最低水平。
 
-rss · 宏观经济 · 新闻检索 · 12月29日 00:24
+rss · 宏观经济 · 新闻检索 · 12月29日 00:23
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="http://jjckb.xinhuanet.com/20261229/f8609996397c40b39d6b15c6e5a98d1f/c.html">经参思享汇·年终智见丨华福证券首席经济学家管涛：政策工具箱完备 多...</a></li>
-<li><a href="https://www.jjckb.cn/20261229/f8609996397c40b39d6b15c6e5a98d1f/c.html">经参思享汇·年终智见丨华福证券首席经济学家管涛：政策工具箱完备 多...</a></li>
-<li><a href="https://finance.eastmoney.com/a/202612293966370112.html">经参思享汇·年终智见丨华福证券首席经济学家管涛：政策工具箱完备 多...</a></li>
+<li><a href="https://news.qq.com/rain/a/20261228A05W6O00">特朗普突然又向美联储“开火”！怒斥其为美国“最大、最危险的敌人”</a></li>
+<li><a href="https://www.orientaldaily.com.my/news/international/2026/12/28/873291">危险程度胜过中国或俄罗斯 特朗普指美联储是美国“最大”敌人 | 国际 | ...</a></li>
+<li><a href="https://www.singtaousa.com/2026/12/28/news/usa/trump-calls-the-fed-his-biggest-enemy-and-demands-lower-interest-rates/">特朗普斥美联储为最大敌人 要求降低利率 - 星岛日报</a></li>
 
 </ul>
 </details>
 
-**标签**: `#外汇市场`, `#宏观政策`, `#汇率`, `#管涛`, `#政策工具箱`
+**标签**: `#美联储`, `#特朗普`, `#央行独立性`, `#货币政策`, `#待核实`
 
 ---
 
 ## 金融投资
 
 <a id="item-market-news-1"></a>
-### [财联社早报：标题提到纳指领涨美股、人工智能文件与泽连斯基和平表态，正文细节缺失](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IU0ZiMkUyTWdPQTEzckFDdnBvVGpzV3ljNTAyYU9oZnJvczV2SVNoQU1wQ1d1NVozeGVnbm9qZm5hYi1aZkpsUA?oc=5) ⭐️ 6.0/10
+### [东方财富报道：深夜美股科技股普跌，哔哩哔哩跌超 8%](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EVGZNU3dKSEtxQTlLSVliWXBNNTdZU2lzS05hVkx5cUs2cy1IakZWQ3Z5NURLUy1OLWpBSmM5Mmk3LXJ3U1pJVVBqQ0VpMm9mV1Y2cS1XcjVab2hQa0ZwVG8xdXRkUQ?oc=5) ⭐️ 6.0/10
 
-财联社 12 月 28 日早报用标题汇总了三条消息：美股科技股领涨、纳指走强；中办、国办发文涉及人工智能；泽连斯基表示愿在保留至少 75%领土控制权的基础上达成和平协议。这条早报只提供标题，没有给出指数涨幅与报告期、文件名称与发布时间、表态场合等细节，因此上述内容未被核实。检索到的相关报道显示，人工智能法草案于 12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议；该事项属于立法程序，是否就是标题所说的“中办、国办发文”尚无法确认。关于泽连斯基“保留至少 75%领土”的说法，另有报道提到他在 10 月 21 日接受福克斯新闻采访时作出上述回应，也有报道称他同意在保留 75%领土的前提下冻结现状。纳指当日的具体表现没有找到对应日期的可靠数据。
+东方财富报道，当地时间深夜美股大型科技股普遍下跌，其中 SK 海力士跌超 2%、特斯拉跌近 2%；中概股同样走弱，哔哩哔哩跌超 8%。报道未说明具体交易日期、统计口径或下跌原因，也未提供完整市场数据，上述跌幅仍待独立核实。
 
-rss · 金融投资 · 新闻检索 · 12月28日 02:21
+rss · 金融投资 · 新闻检索 · 12月29日 00:19
 
-**「实际意义」** 在正文缺失的情况下，这些标题只能提示当天议题涉及美股科技板块、人工智能治理政策和俄乌和谈三个方向，不足以判断具体政策内容或市场影响幅度。若后续披露人工智能相关文件细节，需关注其适用行业、监管框架和合规要求，但目前没有证据支持更具结论性的判断。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://news.cctv.cn/2026/12/28/ARTIHRWoQyO0oz5pe6TTRxUA261228.shtml">人工智能法草案提请全国人大常委会会议初次审议</a></li>
-<li><a href="https://news.qq.com/rain/a/20261228A0HI8900">人工智能法草案提请审议，如何促发展、强治理_腾讯新闻</a></li>
-<li><a href="https://news.qq.com/rain/a/20261022A03G1600">泽连斯基：愿在保留至少75%领土控制权基础上达成和平协议</a></li>
-<li><a href="https://news.qq.com/rain/a/20261022A03C3H00">泽连斯基：愿在保留至少75%领土控制权基础上达成和平协议；特朗普：俄...</a></li>
-<li><a href="https://www.sohu.com/a/1118850641_122810329">泽连斯基松口：能冻结现状保住75%领土，就愿意达成和平协议</a></li>
-
-</ul>
-</details>
-
-**标签**: `#财联社早报`, `#美股科技股`, `#人工智能政策`, `#地缘政治`, `#待核实`
+**标签**: `#美股`, `#科技股`, `#中概股`, `#市场表现`, `#股价异动`
 
 ---
 
 ## 产业发展
 
 <a id="item-industry-news-1"></a>
-### [意大利 2028 年容量拍卖授出 12 吉瓦电池储能](https://news.google.com/rss/articles/CBMitAJBVV95cUxPMmJnOG1ZVkZsZFRwSm02d2EzdXhxSldieEczQ2JaZ1NtS1FydEo4NFdFUHZXU2dIRkQ1WjlSUGFRLVJsRVh2TGRtb0x2LUJNa2tjdDlrd0tXeXRiUXQyb3B0R0hvODdJdVJnSGdsMVZfelplZ1VMVzB0QUJwU0pvbXlxNGVvZ3VaS2tGNkE2VmdHSWZTYlRpamhxemZoQnhiYnl5MjlJdEhMTVRGY0s5clhYYUUzSWd6NHJKY2Nsd3Q2ZDdsVGdQVG1RQ1J0UUVsQ1BsUVlOeUFTaEE5QWlUOTNCSlJiLUpaLTJueF9GVzVQTXFKY3E0WDNJUURUeGdhRDB5NjkyS2lFV0ZKR0M2bTNhdjh0anRPajZ5ZjJkczdNRTVnRzk4VWtUSFJtNHdfNUlPWA?oc=5) ⭐️ 7.0/10
+### [安徽公布电网侧独立新型储能清单：4 个项目入选、33 个进备选库，合计 3.36GW/9.81GWh](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WQUZLSnpROGQ1YURWMUNjSTNQdDdOMXN1Xzk0NWtiWW9CWklnQ1pPMzJ5TU9pU2RpMWZBbWNQeW5BeUhGT2ZoT2g0VUFIUGsxS1dEMmdRaUh4bVpRWlZLeWtDYnRYbVk?oc=5) ⭐️ 7.0/10
 
-意大利电网运营商 Terna 的 2028 年容量市场拍卖向电池储能授出约 12 吉瓦容量；pv magazine 与 ESS News 称，这一规模创纪录，约占本次新增合同容量的 70%。ESS News 还报道，未纳入 MACSE 招标的项目竞争激烈，压低了南部出清价格。拍卖所涉项目的具体投运时间和时长条款仍有待进一步核实。
+据中关村储能产业技术联盟（CNESA）转载及媒体检索结果，安徽省发展改革委于 12 月 28 日发布《关于公布安徽省可给予容量电价的电网侧独立新型储能项目清单和备选库的公告》：截至 2026 年 12 月 22 日，4 个项目进入可给予容量电价的电网侧独立新型储能项目清单，33 个项目进入备选库，合计规模为 3.36GW/9.81GWh。公告称，相关项目依据《安徽省电网侧独立新型储能项目清单管理办法（试行）》，经项目单位申报、市发展改革委推荐，再由省发展改革委（省能源局）汇总。目前可查证的信息仅为公告标题、发布日期与项目数量、规模，涉及的项目名称、业主单位、并网时间表及容量电价标准尚未见披露，待原始文件核实。
 
-rss · 产业发展 · 新闻检索 · 12月28日 14:03
+rss · 产业发展 · 新闻检索 · 12月29日 06:07
+
+**「影响与待核实点」** 就制度设计而言，该清单与备选库是安徽省电网侧独立新型储能获取容量电价的前置筛选机制；其中“可给予容量电价”的表述意味着，入选清单与进入备选库在收益机制上并不等同。3.36GW/9.81GWh 是清单与备选库的注册储备规模，不等同于已投运装机，也不等同于已落实的容量电价安排；这 4 个清单项目最终落实多少容量电价、33 个备选项目后续如何递补或调出，仍取决于管理办法规定的复核与退出流程，目前尚无证据显示具体入退机制细则与时间安排。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/">Italy awards 12 GW of battery storage in record capacity auction</a></li>
-<li><a href="https://mgrid.org/2026/12/23/italys-2028-capacity-market-auction-awards-12-gw-of-battery-storage-about-70-of-the-new-capacity/">Italy’s 2028 Capacity Market Auction Awards 12 GW of Battery ...</a></li>
-<li><a href="https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/">Italy awards 12 GW of battery storage in record 2028 Capacity ...</a></li>
+<li><a href="https://www.sohu.com/a/1121311687_121123908">安徽独立储能清单：4个项目入清单，33个项目进备选库，总规模3.36GW/9...</a></li>
+<li><a href="https://fzggw.ah.gov.cn/jgsz/wgdw/snyj/tzgg/150777431.html">关于公布安徽省可给予容量电价的电网侧独立新型储能项目清单和备选库...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#意大利`, `#电池储能`, `#容量拍卖`, `#储能政策`, `#电力市场`
+**标签**: `#独立储能`, `#新型储能`, `#安徽`, `#项目清单/备选库`, `#储能装机规模`
 
 ---
 
 <a id="item-industry-news-2"></a>
-### [中国电建贵阳院与同济大学共建新能源结构工程技术研究中心](https://news.google.com/rss/articles/CBMiXEFVX3lxTE52MUJkTTF2X29pZ0NUQ1F2RFVYM1RqMkhVSV9mMjNXUGhBVDVqZDZMWnpObTJfV0F0NmxuTlJmT3B0YXNRS09ySWNoVlROSUdDLW1yem94ZkVvcFhy?oc=5) ⭐️ 6.0/10
+### [48 吨储能柜以整柜搭乘铁路试运首列，经重庆—厦门转海运赴中东](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ubXlDbEpUNGloWXJDR1Mwam5sZ0UwTmhrMTBnNEhaaUI2YnNySW82YnQ4VVhpTHFEWG9jT2FXS29yZ1hoYkFEYkJmZkU0OUh2VDdCRDBreXBUcmtiQVdn?oc=5) ⭐️ 6.0/10
 
-据同济大学新闻网收录的信息（2026 年 12 月 28 日），中国电建集团贵阳勘测设计研究院与同济大学将共建新能源结构工程技术研究中心。这是工程企业与高校在新能源结构工程方向开展产学研合作的安排，但该条目目前仅有标题，未披露研究方向、团队组成、投入规模、建设周期和成果转化方式等细节，相关具体内容仍待核实。
+国家铁路局消息称，12 月 26 日锂电池储能柜全国铁路试运首发活动在重庆举行；48 吨储能柜以整柜形式搭乘首趟专列发运，储能柜由此首次实现铁路运输。该批货物从重庆通过铁路运至厦门，再转海运前往中东；铁路部门为储能柜开辟绿色通道，采用铁路直达、抵港直装的运输方式。此前，铁路行业标准《锂电池铁路运输技术要求》已正式实施。此次运输处于试运首发阶段，储能柜的容量、电池型号及后续班次等信息尚未披露。
 
-rss · 产业发展 · 新闻检索 · 12月28日 14:15
+rss · 产业发展 · 新闻检索 · 12月29日 01:18
 
-**标签**: `#新能源`, `#产学研合作`, `#结构工程`, `#工程技术研究中心`, `#同济大学`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.guancha.cn/ChengShi/2026_12_27_914122.shtml">我 国 锂 电 池 储 能 柜 首 次实现 铁 路 运输</a></li>
+<li><a href="https://www.ithome.com/1/047/909.htm">ithome.com/1/047/909.htm</a></li>
+
+</ul>
+</details>
+
+**标签**: `#储能柜`, `#锂电出海`, `#铁路专列`, `#物流通道`, `#储能运输`
 
 ---
 
 <a id="item-industry-news-3"></a>
-### [报道称浙江人形机器人整机出货量占市场 50%，未披露统计口径与数据来源](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTVVYXJid3pSN0puWU43aFpZMmhjQ1kwTVpkaTNvMnRpdlB2NzBjc2R2OUxkTGwyUlgxQWtNRHg0WWNvT0dKMmVST1FCOHZTSThLWi1NVEU1SWFhYWJEaDRVZ3hjejI2elNEbjhVYklEWUYwY3Y0c1ZSNHhOMEVfVXR3?oc=5) ⭐️ 6.0/10
+### [中创新航自贡基地首批储能电芯下线](https://news.google.com/rss/articles/CBMiakFVX3lxTE1WNzZua0VVTDZCSTlLSC1qY1MzTEo4QnZ6VFZrM0FxVTRGSmowWXBDeUVZMlhkMW05V25SYWtmb3RILUl2NVE2MzBNUlJvTUF0LTE5M25mQXdEekZ5cDdpTjBYMm1na2d1U2c?oc=5) ⭐️ 6.0/10
 
-新华网浙江的一篇报道标题称，浙江是机器人产业重镇，人形机器人整机出货量占市场 50%；该报道未说明这一份额对应的是全国市场还是全球市场，也未说明统计区间、出货量基数及数据来源。作为对照，IDC 统计的 2026 年上半年全球人形机器人出货量接近 2.5 万台、同比增长 432.1%，其中中国出货量超过 1.9 万台；另有报道称今年我国人形机器人整机产量有望突破 10 万台。上述数据无法直接验证浙江 50%份额，仍需结合官方统计或企业披露核实。
+人民网四川频道 2026 年 12 月 29 日报道，中创新航自贡基地首批储能电芯正式下线，标志该基地储能电芯生产进入产出阶段。报道未披露该基地的产能规模、产线技术路线、订单及客户信息，也未说明对供需和成本的具体影响，相关细节尚待核实。
 
-rss · 产业发展 · 新闻检索 · 12月29日 01:00
+rss · 产业发展 · 新闻检索 · 12月29日 03:06
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://stock.10jqka.com.cn/20260707/c678008862.shtml">今年我国 人 形 机 器 人 整 机 产 量 有望突破10万台 | 同花顺财经</a></li>
-<li><a href="https://shichang360.com/research/1792020372841">shichang360.com/research/1792020372841</a></li>
+**「产业影响」** 首批电芯下线意味着该基地具备储能电芯产出能力，但是否进入规模量产、产能爬坡节奏及订单兑现情况仍需后续数据验证。在缺少产能与成本信息前，尚不宜判断其对储能电池供需和价格的具体影响。
 
-</ul>
-</details>
-
-**标签**: `#人形机器人`, `#机器人产业`, `#浙江`, `#出货量`, `#产业集聚`
+**标签**: `#储能电芯`, `#中创新航`, `#产能投产`, `#四川自贡`, `#电池制造`
 
 ---
 
 <a id="item-industry-news-4"></a>
-### [海辰储能参与的 1.2GWh 千安时级长时构网型储能项目并网](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzUEtBVXZOSkJQeWxnWi1MZ2dxdnFzbzlaQ2pSMmRKZTZlNnlvRVM3OVoxbkR6aFVYdlR3SVVVeE0wWXB5Q0pFSnNPdzA2dnliR1FaazJUOENjeWxoUHVZ?oc=5) ⭐️ 6.0/10
+### [财联社早报：工信部称将做好光伏、锂电池产能调控，国家数据局研究促进词元供给政策](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1USVdJSEQyTEpCMlktZW1DOHFaaXFzdDNoNlNndW5xclhvejNrZmRsQU51bnRzcVBYYnhrRzBaVmFzZnJYWE5YTQ?oc=5) ⭐️ 6.0/10
 
-据碳索储能网 2026 年 12 月 28 日报道，海辰储能参与的 1.2GWh 千安时级长时储能构网型储能项目宣布成功并网。北极星储能网、Solarbe 等转载内容称，项目采用海辰储能 1175Ah 电芯，该电芯被称为全球首款量产的千安时级长时储能大电芯，面向 4 小时长时储能场景设计，此次并网拓展了该电芯在 GWh 级大型构网型储能场景的规模化应用。报道未披露项目业主、所在具体地点、投资额与电芯订单规模等细节，上述项目信息主要来自企业宣传性表述，尚待独立核实。
+财联社 12 月 29 日早报以标题形式称，工信部将做好光伏、锂电池等产能调控，国家数据局将研究出台促进词元（Token）生产供给的相关政策；早报未披露具体措施、文件或时间表。同日华尔街见闻早餐称工信部部署产能调控，并援引国金预计，光伏重在存量退出、锂电重在放慢扩产；行业媒体报道称，工信部电子信息司司长杨旭东在光伏行业协会年度大会上表示 2026 年光伏行业治理进入攻坚期。国家数据局此前已将 Token 的中文译名定为“词元”，业内已尝试将词元打包上架电商专区，以推动词元交易。
 
-rss · 产业发展 · 新闻检索 · 12月28日 13:16
+rss · 产业发展 · 新闻检索 · 12月29日 00:25
 
-**「影响」** 从标题来看，若并网情况属实，这意味着千安时级大电芯进入 GWh 级长时构网型储能项目的实际应用阶段，可作为观察大容量电芯在长时、构网型场景中集成效果的案例。但现有信息未给出项目实际储能时长配置、循环寿命、系统成本或供货规模，量产降本与规模化效果仍待后续披露印证。
+**「影响」** 若产能调控措施落地，其将影响光伏、锂电池环节的扩产节奏和存量产能退出安排，进而作用于供需与价格；但本次早报仅有标题级信息，具体手段（如产能置换、能耗与环保门槛等）尚未见公开文件，实际影响仍待政策细节确认。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://news.bjx.com.cn/html/20261228/1525859.shtml">1.2GWh！海辰储能助力千安时级长时储能构网型储能项目成功并网1.2GWh...</a></li>
-<li><a href="https://www.eraes.com.cn/24xiao-shi-re-men-xin-wen/1.2gwh-da-mo-lian-zhen-jin-gun-hai-chen-chu-neng-zhu-li-qian-an-shi-ji-zhang-shi-chu-neng-gou-wang-xing-chu-neng-xiang-mu-cheng-gong-bing-wang.html">1.2GWh！大漠炼真金丨海辰储能助力千安时级长时储能构网型储能项目成...</a></li>
-<li><a href="https://cn.solarbe.com/news/20261228/50041885.html">1.2GWh！大漠炼真金丨海辰储能助力千安时级长时储能构网型储能项目成...</a></li>
+<li><a href="https://wallstreetcn.com/articles/3789073">华尔街见闻 早 餐FM-Radio | 2026 年 12 月 29日 - 华尔街见闻</a></li>
+<li><a href="http://m.solarzoom.com/index.php/marticle/198251">工 信 部 发声 光 伏 行业再迎 产 能 调 控 强 信 号</a></li>
+<li><a href="https://m.163.com/dy/article/KTNHQ3NL0519DDQ2.html">m.163.com/dy/article/KTNHQ3NL0519DDQ2.html</a></li>
+<li><a href="https://lw.news.cn/20261201/393b453366da4dd2b25fad4306ca4f9c/c.html">推动 词 元 交易量质齐升-瞭望周刊社</a></li>
 
 </ul>
 </details>
 
-**标签**: `#储能`, `#构网型储能`, `#长时储能`, `#海辰储能`, `#项目并网`
+**标签**: `#光伏`, `#锂电池`, `#产能调控`, `#工信部`, `#政策`, `#新能源制造`
 
 ---
 
 <a id="item-industry-news-5"></a>
-### [湖北省经信厅称高端半导体真空设备企业华中总部落户武汉，企业名称尚未披露](https://news.google.com/rss/articles/CBMickFVX3lxTE1FelBCc09fdVlMQTVnS0FGallxcEplREZmVHBtV3lFbDRMOHJKUC1XalFSSzVFMERfVE41SEZHYkJhclJ5djlzMHRWb3NXaG02eDA5aHhWdWlzekM5QVVmYkNfTGwyeFNVeDkyVW5GdTh0QQ?oc=5) ⭐️ 6.0/10
+### [报道称全钒液流储能产业链以“上海研发+云南制造”在滇中成型](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ub0VmU1I0aVFKWm9yRnVVTlZfWTFFRXBqSkdpOERGUmlMWnVzT3FlZVhiOHA4SlMzTzdnclpybG1XTFFUSUI4RTE4bFdXUnFrLTJsd0RJR1lrZw?oc=5) ⭐️ 6.0/10
 
-2026 年 12 月 28 日，湖北省经济和信息化厅发布消息称，一家高端半导体真空设备领域的领军企业将其华中总部落户武汉。该发布只提供了标题层面的信息，没有披露企业名称、投资金额、产能规划、落地园区和时间表，属于待进一步核实的线索。
+上观 12 月 29 日报道称，全钒液流储能产业链正以“上海研发+云南制造”的分工在滇中地区成型；报道未披露相关企业、项目名称、产能、投资额、量产阶段或订单信息，产业规模与实际进展仍待核实。“上海研发+云南制造”是沪滇协作中探索的“4 个+”模式之一，公开报道提到沪滇临港昆明科技城为云南承接东部产业转移的承载区。
 
-rss · 产业发展 · 新闻检索 · 12月28日 07:23
+rss · 产业发展 · 新闻检索 · 12月29日 02:00
 
-**「影响评估」** 半导体真空设备是薄膜沉积、刻蚀等工艺环节的配套装备。如果后续信息确认，这家企业确实在武汉设立总部的，武汉在半导体设备环节的本地供给和配套能力将有所增强。但仅凭现有标题，无法判断项目投资规模、产能大小，也无法判断它对供应链和区域产业格局的实际影响。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.cnstock.com/commonDetail/264418">高规格产业对接活动密集举办 更大力度推动产业梯度有序转移-上海证券...</a></li>
+<li><a href="https://laos.kunming.cn/c/2023-10-26/13772640.shtml">ແຂວງຢຸນນານຈັດຕັ້ງຄະນະຜູ້ແທນໄປນະຄອນຊຽງໄຮເພື່ອດຶງດູດການລົງທຶນແລ ...</a></li>
 
-**标签**: `#半导体设备`, `#真空设备`, `#武汉`, `#区域布局`, `#招商落地`
+</ul>
+</details>
+
+**标签**: `#全钒液流电池`, `#储能产业链`, `#云南`, `#区域产业布局`, `#待核实`
 
 ---
 
 ## 人工智能
 
 <a id="item-ai-news-1"></a>
-### [vLLM-Omni 宣布 Day-0 支持 Sand.ai 482B 参数 MAGI-2 音视频生成模型](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 7.0/10
+### [Anthropic 移除 Claude Desktop 欺诈预防测试并将删除数据](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) ⭐️ 8.0/10
 
-vLLM-Omni 团队发布技术博客称，vLLM-Omni 已提供对 Sand.ai 的 MAGI-2 的 Day-0 支持；MAGI-2 是一个 482.26B 参数、用扩散 Transformer 联合生成视频与立体声音频的模型，训练和推理尚未由独立第三方验证。团队在八张 B300 上用同一段十秒“咖啡馆”提示（1280×720、25 fps、16 步、seed 42）对路由专家采用四种精度配置进行自测（每种配置仅计时一次）：FlashInfer 路由专家的 NVFP4 配置相比 BF16 配置使最高峰值显存从 173.42 GiB 降至 89.41 GiB，减少了 84.01 GiB，生成耗时从 113.36 秒变为 111.58 秒；团队明确表示，不应指望 1.78 秒的加速可以复现。质量方面，以原生 BF16 帧为参照，FlashInfer BF16 与 NVFP4 的 RGB 平均绝对误差分别为 1.44 和 7.23（0–255 标度），音频质量与口型同步未评分。
+Anthropic 在官方支持文档中表示，已更新 Claude Desktop 以移除一项欺诈预防测试；该测试于 12 月 15 日至 27 日面向 Free、Pro、Max 和 Ultra 账户中不足 10% 的账户运行，未涉及 Team 或 Enterprise 账户。文档称测试收集了设备标识符，包括机器 ID、硬件序列号和安全芯片 TPM 的公钥，这些信息在电脑上先经哈希处理；Anthropic 还称测试未读取聊天、文档或用户输入内容，并表示正在删除测试收集的数据。Interesting Engineering 报道称，此举发生在隐私反弹之后，Anthropic 承认相关代码的范围超出识别欺诈账户所需。
+
+hackernews · matthieu\_bl · 12月29日 01:18 · [社区讨论](https://news.ycombinator.com/item?id=51097445)
+
+**「背景」** 此前 Hacker News 上已有关于 Claude Desktop 隐藏设备检查的讨论；一则被归档的推文称，Anthropic 一名工程师将相关组件描述为“木马”，但当时可得证据仅为推文和评论，未有独立技术报告或公司公开声明确认这一说法。
+
+**「影响与争议」** Hacker News 评论认为官方说明使用了“包括”等措辞，未明确列出全部收集范围，且未道歉；这显示争议焦点不仅是测试本身，也包括披露方式与用户信任。上述为社区观点，数据范围和责任认定仍以 Anthropic 或监管机构后续披露为准。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Removing a fraud prevention test from Claude | Claude Help Center</a></li>
+<li><a href="https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash">Anthropic removes hidden Claude Desktop module after privacy...</a></li>
+<li><a href="https://twitter.com/addyosmani/status/2137276318526148657">2026-12-28 — Anthropic 工程师确认 Claude Desktop 内嵌加密木马组件</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI隐私`, `#Claude`, `#Anthropic`, `#数据合规`, `#用户信任`
+
+---
+
+<a id="item-ai-news-2"></a>
+### [vLLM-Omni 支持 482B MAGI-2，NVFP4 路由专家峰值显存下降 84.01 GiB](https://vllm.ai/blog/2026-12-29-magi2-day0) ⭐️ 8.0/10
+
+vLLM-Omni 宣布支持 Sand.ai 的 MAGI-2 模型：这是一个 482.26B 参数的扩散 Transformer，可在 16 步去噪中联合生成视频与立体声音频，其中 463.86B 参数位于路由专家。框架方在 8 张 B300 上以 10 秒咖啡馆提示（1280×720、25fps、16 步、seed 42）自测，将 FlashInfer 路由专家从 BF16 改为 NVFP4 后，最高峰值显存从 173.42 GiB 降至 89.41 GiB（减少 84.01 GiB），生成时间则从 113.36 秒变为 111.58 秒；每个配置只计时一次，作者明确表示不应依赖这一 1.78 秒加速。相对原生 BF16 输出，NVFP4 配置的 RGB 平均绝对误差为 7.23（0–255 标度），音频质量和口型同步未评估。
 
 rss · vLLM Blog · 12月29日 00:00
 
-**「模型结构与配置」** 据博客介绍，MAGI-2 的 40 层 Transformer 中，MoE 层位于中间 36 层：每层有 16 个路由头，每个路由头各自从 256 个专家的专家库中选取 top-8，因此一个 token 会激活每层 4,096 个路由专家中的 128 个。由于在 BF16 下共有 36 层、每层 4,096 个专家，这些路由权重合计约 864 GiB；当八个 GPU 各承载一份模型时，每张卡约占 108 GiB。
-
-**「实际意义与限制」** 博客称，这次只量化路由专家，注意力、共享专家等分支保持原精度；降低显存占用是使用多卡部署这类超大 MoE 扩散模型的主要门槛之一。不过，团队在早期 FlashInfer 集成上每种配置只测一次，峰值显存只统计 PyTorch 分配，量化后 RGB 误差上升且未评估音频与口型同步，因此节省显存与画质下降之间的取舍仍需更多评测。
+**「影响」** 若在更多提示与硬件上可复现，NVFP4 路由专家可将峰值显存压到 90 GiB 以下，显示低精度专家对超大 MoE 扩散模型的显存瓶颈有实际缓解；但该测试仅覆盖单个提示、单个配置的一次计时，画质误差与未评估的音频指标，以及加速是否稳定，仍需独立验证。
 
 **标签**: `#vLLM-Omni`, `#MAGI-2`, `#MoE扩散模型`, `#NVFP4`, `#推理优化`
 
 ---
 
-<a id="item-ai-news-2"></a>
-### [agent-sprite-forge：用 Agent skills 生成 2D 游戏美术与可玩游戏](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 6.0/10
+<a id="item-ai-news-3"></a>
+### [vime v0.4.0 发布：异步 rollout 扩至多节点并新增升腾 NPU 支持](https://vllm.ai/blog/2026-12-29-vime-v0-4-0) ⭐️ 7.0/10
 
-GitHub 项目 0x0funky/agent-sprite-forge 出现在 12 月 29 日的 trending 榜单上。项目描述称，它通过 Agent skills 把请求转成 2D 游戏角色、动作、地图，以及可在浏览器中游玩的完整游戏。材料显示，该项目使用 Python，约有 10,808 个 star，当日新增 1,492 个。检索结果补充称，该项目采用 MIT 许可、包含 5 个 skills，并可通过 npx 或 Claude 插件安装，但需安装依赖；现有证据未披露所用模型、技能实现细节、生成质量或独立测试结果，star 数只能说明关注度。
+vime 项目与 vLLM 团队于 2026 年 12 月 29 日发布 vime v0.4.0，将全异步 rollout 扩展到多节点，接入 vLLM 原生权重更新与稀疏 delta 同步，支持在线训练 EAGLE3、DSpark 草稿模型的投机解码，并新增升腾 NPU 原生支持。项目方自测显示，在 2×16 NPU、GRPO、Qwen3.5-35B-A3B、全局 batch 256 和 16K 响应上限下，分布式异步 rollout 使单步 rollout 时间从 451.65 秒降至 383.24 秒（−15.15%），端到端吞吐从 5,576 提升至 6,648 tokens/s（+19.22%）。在 Qwen3-30B-A3B、8 GPU、30 轮 GRPO 的测试中，DSpark 使 rollout 提速 2.02 倍、完整训练步提速 1.21 倍；这些数字均为厂商自测、配置有限，尚无独立验证。
 
-github · 0x0funky · 12月29日 01:17
+rss · vLLM Blog · 12月29日 00:00
+
+**「影响」** 按发布说明，这些改动旨在缓解异步 RL 中 rollout 调度和解耦部署下权重同步的瓶颈，并让 vime 的训练流程覆盖更多硬件平台。实际收益仍取决于集群规模、模型和部署方式；现有性能数据均为项目方自测，稀疏同步指标仅覆盖初始同步后的三次更新。
+
+**标签**: `#RL训练`, `#vLLM`, `#开源工具`, `#推理优化`, `#升腾NPU`
+
+---
+
+<a id="item-ai-news-4"></a>
+### [开源仓库 agent-sprite-forge 登上 GitHub 日榜：Agent 技能可生成 2D 游戏美术](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 6.0/10
+
+2026 年 12 月 29 日，GitHub 每日趋势榜收录开源仓库 0x0funky/agent-sprite-forge。该项目以 Python 编写，累计 11,421 星，当日新增 1,492 星。仓库描述称，其 Agent 技能可将请求转化为 2D 游戏美术，包括角色、动作和地图，也可生成可在浏览器中游玩的完整游戏。第三方技能目录显示，该项目包含 generate2dsprite、generate2dmap、video2dsprite 等共 5 个技能，可通过 npx skills add 安装，并称能从提示生成精灵表、透明 PNG 帧和动画 GIF；但当前榜单信息未提供实现细节、模型依赖、许可证或测试结果。
+
+github · 0x0funky · 12月29日 06:26
+
+**「影响」** 如果仓库描述所述的生成能力和技能可用性能得到验证，这类 Agent 技能可能将 2D 角色、地图和可玩浏览器原型的部分制作流程自动化，从而降低原型阶段成本。但星级增长只反映关注度，当前信息未提供许可证、模型依赖或测试结果，实际生成质量与可复现性仍待核实。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://github.com/0x0funky/agent-sprite-forge">GitHub - 0 x 0 funky / agent - sprite - forge : Agent skills that turn...</a></li>
+<li><a href="https://www.openagentskill.com/skills/0x0funky-agent-sprite-forge">Agent Sprite Forge | OpenAgentSkill</a></li>
 <li><a href="https://www.skills.sh/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge — Agent skills</a></li>
 
 </ul>
 </details>
 
-**标签**: `#GitHub 开源项目`, `#AI Agent`, `#游戏美术生成`, `#AI 编程`, `#2D 资产生成`
-
----
-
-<a id="item-ai-news-3"></a>
-### [开源项目 Moltskin-Browser 登上 GitHub 日榜，面向 AI Agent 的指纹浏览器](https://github.com/yushui2022/Moltskin-Browser) ⭐️ 6.0/10
-
-2026 年 12 月 29 日的 GitHub 日榜收录了 yushui2022/Moltskin-Browser：该项目是 Python 项目，仓库自述为基于修改版 Chromium 的开源“反检测指纹浏览器”，提供按配置文件隔离的浏览器环境、代理和本地运行时，并可通过 MCP 供 Claude、GPT/Codex、Antigravity 等 AI Agent 控制。页面显示其总 star 为 1,710、当日新增 532；第三方目录和项目页还称其基于 Chromium 159、采用 MIT 许可。上述能力主要来自项目自述与目录收录，尚无独立测试或合规审查结果。
-
-github · yushui2022 · 12月29日 01:17
-
-**「影响」** 对需要多账号隔离、代理与自动化控制的开发者，该项目提供了可自行部署的候选方案；但“反检测”用途可能涉及平台服务条款与法律合规风险，使用前需自行评估。GitHub 热度仅反映关注度，不能验证指纹效果、稳定性或安全性。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/yushui2022/Moltskin-Browser">GitHub - yushui 2022 / Moltskin - Browser : Open-source anti - detect ...</a></li>
-<li><a href="https://lobehub.com/mcp/yushui2022-moltskin-browser">Moltskin Browser | MCP Servers · LobeHub</a></li>
-<li><a href="https://www.ithub.directory/browser-automation-scraping/moltskin-browser">Moltskin : Open-Source Anti - Detect Browser for AI Agents</a></li>
-
-</ul>
-</details>
-
-**标签**: `#开源工具`, `#AI Agent`, `#MCP`, `#浏览器自动化`, `#指纹浏览器`
-
----
-
-<a id="item-ai-news-4"></a>
-### [BBC 报道香港资料外泄事故激增，专家分析 AI 代理对网络攻击的影响](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tZUVnUVhXbVRzZlBXazZvcmxPNzJfc0FvS0JSU0gyTlpvdExYNlUwWEZYMWNOTUdGQXBfcU1WRTFMSTYtckNCa2c5VjlYRlJzQU5LWnNpSlpKSzFZUV9IUlBOcFBFekXSAWxBVV95cUxOMkpORVU4Ulg3N3hCYnR6dTZBaWZ3WlZqaF9ic1hTNUlmM240cXNHTDh2dzhyYW1VcFdqNThGUEdFak1PRkJlWF84MU10ZExvWkFtRnV5Vk1aUERpQk5taGRSWFdoZERCX3JsTmw?oc=5) ⭐️ 6.0/10
-
-BBC 中文报道，2026 年末香港多家机构接连发生个人资料外泄；截至 11 月 29 日接获通报 339 宗，较去年同期增加 51%，其中 165 宗涉及黑客入侵，为去年同期两倍多。报道引述专家称，AI 代理（AI 智能体）今年开始盛行，降低了攻击者自动化寻找和利用漏洞的门槛，并警告目前可能只是第一波，未来或出现针对金融机构的第二波攻击。上述数据及专家判断来自媒体报道，尚非独立验证。
-
-rss · 人工智能 · 新闻检索 · 12月28日 08:08
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/simp">香 港 资 料 外 泄 事 故 激 增 ， AI 如何改变 网 络 攻 击 ？ - BBC News 中文</a></li>
-<li><a href="https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad">香 港 资 料 外 泄 事 故 激 增 ， AI 如何改变网络 攻 击？ - BBC News 中文</a></li>
-<li><a href="https://www.caixinglobal.com/2026-12-14/cover-story-hong-kong-cyberattacks-show-how-ai-has-lowered-the-bar-for-hackers-102515259.html">Cover Story: Hong Kong Cyberattacks Show How AI ... - Caixin Global</a></li>
-
-</ul>
-</details>
-
-**标签**: `#网络安全`, `#数据泄露`, `#AI安全`, `#香港`, `#BBC`
+**标签**: `#AI Agent`, `#Game Development`, `#Open Source`, `#Procedural Content Generation`, `#GitHub Trending`
 
 ---
 
 <a id="item-ai-news-5"></a>
-### [同花顺财经标题称 IBM、徐工集团与火山引擎共建供应链 Agent 评测体系](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iaXd4d3dnU08xd3VRVU43NnRtZm4wcWVYZDJwcE1tVDdQc0N0cGlOTXdIUUZYVXVfM3NjWUh0ZmNZdFBpRkdfalNKbVdSY0xsTkwwM1RCN1NfRkdkaVJmOEh3?oc=5) ⭐️ 6.0/10
+### [开源项目 agent-wechat 提供微信桌面、CLI、API 与 AI Agent 入口](https://github.com/thisnick/agent-wechat) ⭐️ 6.0/10
 
-同花顺财经在标题中称，IBM、徐工集团与火山引擎共同建设供应链领域的 Agent 评测体系。除标题外，该报道未提供评测维度、方法、开放程度、发布时间或实际可用性等细节，相关进展尚待核实。
+GitHub 项目 thisnick/agent-wechat 被列为当日热门仓库。项目页面称，它是一个面向桌面、CLI、HTTP API 和 AI Agent 的开源微信客户端替代方案，基于官方微信 Linux 实现，无需运行官方微信应用。该项目使用 Rust 编写；条目显示其共有 4,216 星、当日新增 841 星，但具体 Agent 能力、部署条件与实际可用性仍缺少独立验证。
 
-rss · 人工智能 · 新闻检索 · 12月28日 11:22
+github · thisnick · 12月29日 06:26
 
-**标签**: `#Agent`, `#评测体系`, `#供应链`, `#企业应用`, `#火山引擎`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick/agent-wechat: Open source WeChat client ...</a></li>
+<li><a href="https://thisnick.github.io/agent-wechat/">Run WeChat on a server and use it from the CLI, AI agents or your...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#开源项目`, `#微信客户端`, `#AI Agent`, `#Rust`, `#API`
 
 ---
 
 ## 软件研发
 
 <a id="item-engineering-news-1"></a>
-### [Linux man-pages 维护者称资金支持枯竭，项目暂停维护](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 8.0/10
+### [Linux man-pages 维护者称资金难以为继，无限期暂停维护](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) ⭐️ 8.0/10
 
-据 LWN 2026 年 12 月 28 日报道，Linux man-pages 维护者 Alejandro Colomar 表示，该项目的支持已经枯竭，因此暂停维护工作；Hacker News 上也出现了关于维护者停止工作的讨论。man-pages 是系统调用和 C 库接口的重要文档，但目前的报道尚未明确停更范围、资金缺口规模以及后续接管安排。
+据 LWN 报道及媒体转述，Linux man-pages 维护者 Alejandro Colomar 表示已无法从经济上持续这项工作，因而“暂时且无限期”停止维护 Linux man-pages 与 shadow 项目。报道称，赞助方已从五家减至三家，总资金低于可持续水平；他将原因归于通货膨胀以及 Linux 基金会和 Sovereign Tech Agency 支持不足。现有材料尚未显示正式替代维护者或后续资助方案。
 
 hackernews · LawnGnome · 12月28日 20:16 · [社区讨论](https://news.ycombinator.com/item?id=51093501)
 
-**「影响」** 该事件将关键开源文档基础设施的可持续性问题再次推到台前：man-pages 长期被开发者、发行版和安全审计场景用作接口参考，维护中断可能增加文档陈旧和接口说明不一致的风险，但实际影响仍取决于是否有新的维护安排。
+**「背景」** 有社区评论回顾，Michael Kerrisk 曾在 2004—2021 年维护 Linux man-pages，此后项目经历交接；评论者将此次停摆视为又一次重大损失。
 
-**「社区讨论」** 评论区围绕 AI 能否替代文档工程展开争论。有评论者称，技术写作和文档工程岗位受 AI 冲击最重，身边不少从业者被裁后转行；也有人认为 LLM 有助于补足清晰写作能力，但很难复现成熟 man page 的风格。另有实践者称，用 Claude 批量生成文档会混入有用信息、错误内容和过度解释，且需要比被记录功能更多的人工指导。还有评论回顾 Michael Kerrisk 在 2004—2021 年维护该项目及其继任者的交接，认为这是重大损失。
+**「社区讨论」** 评论区围绕“AI 能否接手文档”出现明显分歧。有评论称技术写作岗位受 AI 冲击、不少文档工程师被裁，并有人直接表示“AI 可以做”；但也有工程师表示，自己会让模型写很多代码，却绝不让其撰写面向读者的文档或定义设计的概念，核心术语仍需人工维护和迭代。另有开发者回忆 man-pages 帮助其通过 epoll 作业，称其清晰文风在职业工作中难以复制。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://lwn.net/daily/">Welcome to LWN.net</a></li>
-<li><a href="https://zeli.app/story/51093501">Linux man-pages maintainer halts work · Hacker News | Zeli</a></li>
+<li><a href="https://lwn.net/Articles/1116771/">A pause for man-pages maintenance - lwn.net</a></li>
+<li><a href="https://technewsreel.com/software-and-development/linux-man-pages-maintenance-suspended-indefinitely-over-funding-shortfall">Linux man-pages maintenance suspended indefinitely over ...</a></li>
+<li><a href="https://www.startuphub.ai/ai-news/technology/2026/man-pages-dies-of-a-funding-model-not-neglect">Man-pages dies of a funding model, not neglect | StartupHub.ai</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Linux`, `#man-pages`, `#开源维护`, `#资金可持续性`, `#技术文档`
+**标签**: `#Linux`, `#开源可持续性`, `#技术文档`, `#man-pages`, `#维护者`
 
 ---
 
 <a id="item-engineering-news-2"></a>
-### [OpenSSH 10.7 发布：修复数量空前，回应经典密码学不确定性](https://www.openssh.org/releasenotes.html) ⭐️ 8.0/10
+### [Lava 称 Ansible Galaxy 官方仓库遭入侵，建议核查 12 月 7 日以来下载的集合](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 7.0/10
 
-2026 年 12 月 28 日，OpenSSH 10.7 发布。发布说明称，该版本包含空前数量的错误修复，其中部分修复具有安全影响；在 10.6 到 10.7 约 2.5 个月内提交的改动，已超过整个 2025 年。发布说明还把该版本定位为 OpenSSH 项目对经典密码学不确定性上升的初步回应，特别针对有限域密码学，以及 256 位素数域上的椭圆曲线密码学。Phoronix 报道称，此次发布紧随 AI 安全漏洞报告激增，并预计近期会有更频繁的 OpenSSH 发布。
+安全公司 Lava 称，该公司于 2026 年 12 月 26 日发现攻击者利用零日漏洞入侵 Ansible Galaxy 的生产基础设施；The Hacker News 援引 StepSecurity 的称法称，攻击者上传了可在服务器上运行并窃取凭据的集合。相关指引建议，自 12 月 7 日以来直接或通过镜像、缓存下载过集合的组织核查完整性。上述说法目前主要来自安全厂商和媒体报道，尚无官方公告或独立技术确认，应视为待核实的供应链安全事件。
 
-hackernews · hellcow · 12月28日 13:41 · [社区讨论](https://news.ycombinator.com/item?id=51087429)
+hackernews · geerlingguy · 12月28日 17:00 · [社区讨论](https://news.ycombinator.com/item?id=51090466)
 
-**「社区讨论」** 有评论者欢迎在 OpenSSH 这一层移除压缩，认为这原本更符合关注点分离，而且压缩此前还带来过密码学方面的风险。另有评论者提到 Ubuntu 24.04 LTS 的后量子密码 PPA，以及其中当前版本为 10.6p2 的 openssh-pq 包。还有评论者询问：在大家重新转向 ECDSA 后，是否仍需要担心 nonce 重用，以及是否应配置 virtio-rng 等不明显的运维事项；另一位评论者则希望了解一种只保留现代密码与认证协议、不追求向后兼容的精简 OpenSSH 方案。这些均为社区观点或提问，未在讨论中得到验证。
+**「影响」** 若该事件获得确认，风险将波及从 Ansible Galaxy 或其镜像、缓存获取集合的组织，并可能进一步传导至依赖这些集合的自动化任务。由于缺少官方公告和独立技术确认，目前无法判断实际受影响范围，这仍属于条件性评估。
+
+**「社区讨论」** 评论区从多个角度讨论此次风险：有观点认为，生成式 AI 让攻击者能够利用此前难以触及的新攻击维度，绕过既有防护；也有自托管用户据此主张收缩对外暴露面，将服务置于 VPN 之后。面向排查，一名用户建议记录并核对已安装集合的版本、路径、来源和安装日期，并提到 Ansible 论坛上的交叉帖子；另一名初学者询问，在包仓库被入侵时开发者如何判断下载内容是否安全，现有评论未给出明确解答。另有观点认为包管理器仓库是当前风险最高的环节。上述内容多为个人判断或经验，并非经此次事件验证的结论。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.openssh.org/txt/release-10.7">openssh .org/txt/ release - 10 . 7</a></li>
-<li><a href="https://lwn.net/Articles/1116736/">OpenSSH 10 . 7 released [LWN.net]</a></li>
-<li><a href="https://www.phoronix.com/news/OpenSSH-10.7-Released">OpenSSH 10 . 7 Released , More Frequent Releases ... - Phoronix</a></li>
+<li><a href="https://lava.security/blog/ansible-galaxy-compromise">Lava Uncovers Breach of Ansible ’s Official Registry | LAVA</a></li>
+<li><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">Hackers Breached Ansible Galaxy and Planted Code Targeting Users...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#OpenSSH`, `#安全修复`, `#后量子密码`, `#开源基础设施`, `#版本发布`
+**标签**: `#supply-chain security`, `#Ansible Galaxy`, `#open-source registry`, `#security incident`, `#package integrity`
 
 ---
 
 <a id="item-engineering-news-3"></a>
-### [报道称 Ansible 官方 Galaxy 仓库遭入侵，12 月 7 日以来下载的集合需核查完整性](https://lava.security/blog/ansible-galaxy-compromise) ⭐️ 8.0/10
+### [研究者称寻回 Morris 蠕虫原始源代码，并在 archive.org 发布](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ⭐️ 6.0/10
 
-Lava 的报告称，Ansible 官方 Galaxy 仓库被指在 2026 年 12 月 7 日通过零日漏洞遭到入侵，并在 12 月 26 日被发现；相关报道称 Galaxy 已因此离线。报道建议，自 12 月 7 日起直接或通过镜像、缓存下载过集合的组织核验其完整性。StepSecurity 称已核验该时间窗口内发布的 1026 个集合版本，并称攻击者上传的内容以 Galaxy 凭据及用户的 GitHub OAuth 令牌为目标；这些细节仍需以 Ansible 官方确认为准。
+Stratosphere IPS 博客的一篇文章称，作者在 Morris 蠕虫出现 38 年后找到了它的原始源代码，并将源代码发布在 archive.org；文中展示了从 morris.tgz 解包出 exp/thing.dir 目录、其中含 crack.c、hit.c、hosts.c 等源文件的过程。作者的方法线索是：他先从 1988 年当时的分析报告与论文中整理出 30 多位与该次事件分析有关的人员名单，再逐一联系这些人。据报道，该蠕虫于 1988 年 11 月 2 日传播，感染运行 4.2 与 4.3 Berkeley UNIX 的 VAX 计算机和 SUN-3 工作站；目前，这些说法均出自研究者本人的叙述，尚无独立第三方核验代码来源与完整性。
 
-hackernews · geerlingguy · 12月28日 17:00 · [社区讨论](https://news.ycombinator.com/item?id=51090466)
+hackernews · WaluigiBSOD · 12月28日 22:13 · [社区讨论](https://news.ycombinator.com/item?id=51095312)
 
-**「社区讨论」** 评论中，有用户追问原生 Ansible 本身是否也可能被入侵，另有用户认为包管理器仓库当前风险最高；这些属于社区判断，未附验证。有用户从个人经验出发，表示过去为便于分享而把服务暴露在公网，现考虑改为仅经 VPN 访问；还有用户称，关于如何核查已安装集合和角色的版本、路径、来源及日期的原回复已不可用，因此将相同内容转到 Ansible 论坛。
+**「影响与待核实之处」** 若代码确为原始版本，这份代码将对复现 1988 年的蠕虫行为、核对早期报告中的技术描述提供直接一手材料；不过，评论指出，作者既未说明是否联系过罗伯特·莫里斯本人，也未说明是否尝试通过《信息自由法》向政府机构索取材料，因此这些材料的来源追溯链仍不完整。
+
+**「社区讨论」** 评论区中有一处质疑：作者列出的 30 多人名单里明显缺少蠕虫作者罗伯特·莫里斯本人，评论者因此怀疑作者是否联系过他；另有人追问是否曾向美国各类机构提出《信息自由法》申请。有评论者补充说，罗伯特·莫里斯后来与 Paul Graham 共同创办了 ViaWeb 和 Y Combinator；还有评论者贴出了 archive.org 上的源代码发布页面链接，也有人表示自我防护机制阻止其查看该代码。以上均为评论者观点，未经验证。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure">Ansible Galaxy Compromise: What We Verified Across 1,026 ...</a></li>
-<li><a href="https://www.stephane-robert.info/en/post/ansible-galaxy-compromised/">Ansible Galaxy breach: what we know and how to check your ...</a></li>
-<li><a href="https://hol.org/blog/ansible-galaxy-compromise">Ansible Galaxy compromise on 7 December 2026, collections to ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Morris_worm">Morris worm - Wikipedia</a></li>
+<li><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm &#x27;s original source code , after 38...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#security`, `#supply-chain`, `#Ansible Galaxy`, `#open-source`, `#incident-response`
+**标签**: `#Morris Worm`, `#computer security history`, `#source code recovery`, `#Unix`, `#open source archival`
 
 ---
 
 <a id="item-engineering-news-4"></a>
-### [Qt 安全公告：Windows GDI 字体引擎加载 TrueType Collection 存在越界读漏洞（CVE-2026-124670）](https://www.qt.io/blog/security-advisory-cve-2026-124670-qt) ⭐️ 7.0/10
+### [Qt 公告：Qt Interface Framework 两个模型类存在内存破坏漏洞（CVE-2026-149248）](https://www.qt.io/blog/security-advisory-cve-2026-149248-qt) ⭐️ 6.0/10
 
-Qt 于 2026 年 12 月 28 日发布安全公告，披露 Qt GUI 模块字体处理功能中的一个越界读漏洞：在 Windows 平台使用 GDI 字体引擎时，加载 TrueType Collection 可能触发该问题。该问题已被分配编号 CVE-2026-124670；官方公告称它“已被发现”，但并未给出具体的触发输入或利用方式。就现有证据而言，公告正文只有这一段描述，未说明受影响版本范围、严重程度评级、修复版本或缓解措施，公开检索也未找到可独立核实该漏洞的技术细节（同类检索结果只涉及其他 Qt 越界读 CVE，因此无法作为本次结论的依据）。在获得版本与修复信息前，只能确认该问题存在于 Windows GDI 字体引擎路径；对于实际受影响范围、可触发性，以及是否已有修复版本，公告尚未披露（未核实）。
+Qt 于 2026 年 12 月 29 日发布安全公告，披露 Qt Interface Framework 模块中的 QIfPagingModel 和 QIfFilterAndBrowseModel 类存在内存破坏漏洞，该漏洞编号为 CVE-2026-149248。公告目前只确认了漏洞及受影响的具体类，尚未说明受影响版本、严重性、触发条件、修复版本或缓解措施，因此实际影响范围和利用条件仍需等待补充信息核实。
 
-rss · Qt Blog · 12月28日 09:52
+rss · Qt Blog · 12月29日 05:59
 
-**标签**: `#Qt`, `#安全漏洞`, `#CVE`, `#字体引擎`, `#Windows`
+**标签**: `#Qt`, `#CVE`, `#安全漏洞`, `#内存破坏`, `#Qt Interface Framework`
 
 ---
 
 <a id="item-engineering-news-5"></a>
-### [Qt 披露字体渲染信息泄露漏洞 CVE-2026-124632](https://www.qt.io/blog/security-advisory-cve-2026-124632-qt) ⭐️ 6.0/10
+### [Qt 披露 CVE-2026-124632：字体渲染信息泄露漏洞影响 Qt GUI 模块](https://www.qt.io/blog/security-advisory-cve-2026-124632-qt) ⭐️ 6.0/10
 
-Qt 官方发布安全公告，披露 Qt GUI 模块的字体渲染部分存在信息泄露漏洞 CVE-2026-124632；该问题涉及 QFontDatabase C++ 类和 FontLoader QML 类型所使用的 FreeType 字体引擎。公告页面的检索摘要进一步指出，特制的位图字体可通过 Qt FreeType 将内存内容泄露到渲染输出中，受影响版本为 Qt 5.14.0 至 6.8.9，以及 Qt 6.9.0 至 6.12.1。OpenCVE 的收录页面记录该漏洞的发布时间为 2026 年 12 月 28 日，并给出 CVSS 4.0 基础分 0.2（低）。
+Qt 官方博客披露 CVE-2026-124632：特制的位图字体可能通过 Qt 的 FreeType 字体渲染路径，将内存内容泄露到渲染输出中。该问题影响 Qt GUI 模块的字体引擎，可通过 QFontDatabase C++ 类和 FontLoader QML 类型触发。检索摘要列出的受影响版本为 Qt 5.14.0 至 6.8.9 和 6.9.0 至 6.12.1；公告建议修补，但现有证据未提供具体修复版本、CVSS 评分或更详细的技术条件。
 
 rss · Qt Blog · 12月28日 11:43
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.qt.io/blog/security-advisory-cve-2026-124632-qt">Security advisory: CVE-2026-124632: Information disclosure ...</a></li>
-<li><a href="https://app.opencve.io/cve/CVE-2026-124632">CVE-2026-124632 - Vulnerability Details - OpenCVE</a></li>
+<li><a href="https://www.qt.io/blog/security-advisory-cve-2026-124632-qt">Security advisory: CVE-2026-124632: Information ... - Qt</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Qt`, `#安全公告`, `#CVE`, `#FreeType`, `#字体渲染`
+**标签**: `#Qt`, `#安全公告`, `#CVE`, `#FreeType`, `#信息泄露`
 
 ---
 
 ## 前沿科技
 
 <a id="item-frontier-news-1"></a>
-### [NASA 发布 2026 年阿耳忒弥斯协定进展：签署国达 79 个](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/) ⭐️ 7.0/10
+### [NASA 称《阿尔忒弥斯协定》签署国增至 79 个，推动月球合作原则落地](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/) ⭐️ 7.0/10
 
-NASA 于 12 月 28 日发布阿耳忒弥斯协定 2026 年进展综述，称年内新增 20 个签署国、总数达 79 个，约占全球国家四成，也覆盖约三分之二《1967 年外层空间条约》缔约国。文章称，NASA 在 2026 年通过月球基地参与机会、载荷与立方星征集、开放科学研讨会和专业培训推动十项原则落地，并在 10 月国际宇航大会期间举行的第五次负责人会议上通过月球轨道与表面碎片减缓建议，相关建议将提交联合国和平利用外层空间委员会。上述内容为 NASA 方面的项目回顾，所列进展主要是机制建设与会议成果，尚无独立验证的执行成效。
+NASA 在 12 月 28 日表示，随着哈萨克斯坦于 12 月签署《阿尔忒弥斯协定》，签署国在 2026 年底达到 79 个，约占全球国家的 40%，其中约三分之二也是 1967 年《外层空间条约》的缔约方。NASA 称，2026 年通过月球基地参与邀请、面向 2027 年起月球着陆器的科学和技术演示载荷征集、开放科学研讨会，以及 10 月在土耳其安塔利亚举行的第五次负责人会议，推动协定 10 项原则进入实践；会议通过了月球轨道和月面碎片减缓建议，并计划提交联合国和平利用外层空间委员会。这些进展主要涉及国际协调、项目机会和政策建议，尚无新的科学或技术成果细节。
 
 rss · NASA News Releases · 12月28日 20:58
 
-**「背景」** 阿耳忒弥斯协定于 2020 年由美国通过 NASA 和美国国务院，与另外七个创始国家共同设立，是首套旨在提升月球、火星及更远探索中透明度、安全与协调的实践原则。
+**「背景」** 据 NASA 介绍，美国于 2020 年由 NASA 和美国国务院牵头，与另外七个创始国共同设立《阿尔忒弥斯协定》，作为各国探索月球、火星及更远地区时增强透明度、安全和协调的一套实践原则。
 
-**「影响」** 据 NASA 介绍，签署国可参与其未来月球探索、月球基地、载荷与立方星等合作机会，并共同推进互操作性、科学数据共享和碎片减缓等技术标准；这些安排能否转化为实际能力，仍取决于后续任务执行和各签署方的落实。
+**「影响」** NASA 称，签署方可获得未来与 NASA 开展月球探索的机会；会议通过的碎片减缓建议已发布，并将提交联合国和平利用外层空间委员会，体现签署方对透明度的承诺。这些建议属于政策建议，实际执行仍取决于各国后续采纳。
 
-**标签**: `#阿耳忒弥斯协定`, `#月球探索`, `#国际航天合作`, `#空间政策与治理`, `#空间碎片减缓`
+**标签**: `#Artemis Accords`, `#月球探索`, `#国际航天合作`, `#航天政策`, `#NASA`
 
 ---
 
 <a id="item-frontier-news-2"></a>
-### [音乐节蚊虫叮咬偏好研究在 Hacker News 引发讨论，现有材料未含方法与结论](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875) ⭐️ 6.0/10
+### [荷兰音乐节现场横断面研究调查蚊虫叮咬偏好](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875) ⭐️ 6.0/10
 
-2026 年 12 月 28 日，Hacker News 用户 bookofjoe 分享了一篇题为《大型音乐节上的蚊虫叮咬偏好》的 PLOS Neglected Tropical Diseases 文章。所给材料仅包含标题与社区评论，没有摘要、研究设计、样本量、具体结果或限制，因此无法核实该研究发现了什么，也无法判断其是否超出常识。评论中关于血型、个体免疫反应和基因驱动的说法均属个人轶事或未经证实的主张，并非论文结论。
+《PLOS Neglected Tropical Diseases》刊出一项题为“Blood, sweat, and beers: Investigating mosquito biting preferences amidst noise and intoxication in a cross-sectional study at a large music festival”的研究。该研究属于“Mosquito Magnet Trial”，团队在荷兰 Lowlands 音乐节内搭建临时实验室，以横断面研究方式调查音乐节参与者的蚊虫叮咬偏好，并涉及噪音与醉酒等现场因素。现有检索结果仅提供研究背景和设计，未包含样本量、具体偏好结果或作者列出的局限，因此尚不能据此判断结论强度或实际应用价值。
 
 hackernews · bookofjoe · 12月28日 19:36 · [社区讨论](https://news.ycombinator.com/item?id=51092939)
 
-**标签**: `#蚊媒传染病`, `#宿主偏好行为`, `#同行评审研究`, `#公共卫生`, `#证据待核实`
-
----
-
-<a id="item-frontier-news-3"></a>
-### [泰州两只新材料战新子基金完成注册，分别落户泰兴、兴化](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNTFiRHBwQUtsdG9wbURmeDBWa3FYTEZrNGRPejNuYk5fM0VUX3hMR1N5VVdFRjktRDlnRkFZVDJXYlU0cVlUZmpWZmlncEhiN3F5T3ZNNDBaaVNfQTI5S1dKUDB3ektsWFdwY19sMXd4VVZJTGxqMjVlTEZyOUtQX2ludnVTVVI1TUViYThiSQ?oc=5) ⭐️ 6.0/10
-
-据《泰州日报》报道，泰州新材料产业专项母基金旗下两只新材料战新子基金近日相继完成工商注册，分别落户泰兴市、兴化市，规模各 3 亿元、合计 6 亿元，并进入投资运作阶段。其中，落地泰兴的泰州福化战新股权投资合伙企业（有限合伙）被称为泰州战新基金在新材料赛道落地的首只子基金。两只基金的投资方向覆盖先进石化化工新材料、先进钢铁材料、高性能纤维及制品和复合材料等；现有公开摘要未披露具体拟投项目及出资比例。
-
-rss · 前沿科技 · 新闻检索 · 12月28日 06:45
-
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.msn.cn/zh-cn/news/other/%E6%B3%B0%E5%B7%9E%E6%96%B0%E6%9D%90%E6%96%99%E6%88%98%E6%96%B0%E5%AD%90%E5%9F%BA%E9%87%91-%E8%90%BD%E6%88%B7%E6%B3%B0%E5%85%B4-%E5%85%B4%E5%8C%96/ar-AA2kqLfM">泰州新材料战新子基金 落户泰兴、兴化 - MSN</a></li>
-<li><a href="https://www.tznews.cn/article/content.html?key=6b31ad04608b0456058b4568&amp;lanmu=XWZX&amp;pkey=64b7548390eb0290098b4567">泰州新材料战新子基金落户泰兴、兴化</a></li>
-<li><a href="https://news.tianyancha.com/ll_z5xlb01zbe.html">泰州新材料战新子基金落地泰兴、兴化</a></li>
+<li><a href="https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875">Blood , sweat , and beers : Investigating mosquito biting preferences ...</a></li>
+<li><a href="https://www.biorxiv.org/content/10.1101/2025.08.21.671470v1.full.pdf">Blood , sweat , and beers : investigating mosquito biting preferences ...</a></li>
+<li><a href="https://www.msn.com/en-us/entertainment/news/scientists-unlocked-a-music-festival-mystery/ar-AA1NnHv4">Scientists Unlocked a Music Festival Mystery</a></li>
 
 </ul>
 </details>
 
-**标签**: `#新材料`, `#产业基金`, `#泰州`, `#地方政府`, `#待核实`
+**标签**: `#蚊媒传染病`, `#现场流行病学`, `#叮咬偏好`, `#同行评议`, `#音乐节`
+
+---
+
+<a id="item-frontier-news-3"></a>
+### [日照举办海上商业航天发展论坛 聚焦产业链协同](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmpyd05HMm1fdjlkRHJUSHdyN0QzTDF6a1hzd2lQaHg1ejBfMHdqOGQ2SUU1R21GNlhwbWVDYTRTckNvVk9lVFdCMkZfN3ZNNDRlY3VKUW9STEphNnBVam1qM1BfOHM0VjZfdDYwdjU1NS1USG5MTVViRkpEYkZiLVVvWWdFNllqNUFXX1hwU01GZjY2ZjJqSkpn?oc=5) ⭐️ 6.0/10
+
+2026 年 12 月 26 日至 27 日，2026 海上商业航天发展论坛在山东日照举行，由新华网主办、日照星河航天港科技有限公司承办，主题为“聚力海上空天赛道，共建航天产业生态”，专家学者、产业链企业及机构代表参会。新华网报道称，日照星河航天港拟依托海上商业航天发射，带动空天产业链协同发展；相关报道未披露具体项目、投资规模或技术进展。
+
+rss · 前沿科技 · 新闻检索 · 12月29日 03:04
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://app.xinhuanet.com/news/article.html?articleId=20261229c9d316d109ce4d24a5d00e4e6f27acbd">日照聚力海上空天赛道 推进产业链协同发展 - 新华网客户端</a></li>
+<li><a href="https://app.xinhuanet.com/news/article.html?articleId=2026111762ca2f0b5cd647f1bfefd3d8628e002f">日照星河航天港：依托海上商业航天发射 带动空天产业链协同发展 - 新...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#航天产业`, `#海上发射/空天`, `#产业链协同`, `#地方政策`, `#信息待核实`
 
 ---
 
 ## 商业趋势
 
 <a id="item-business-news-1"></a>
-### [财新刊出 AI 企业出海专访：付费方与落地难点成议题](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUVGNwenpGX05hZGUxSzA5TUZXM2JreWVhaS01cTZqZmtpOTVRdGRlUTBZX1hEZGQyZWJqTHJ4cTJGR3ZOTFFXZGN0TmUtRUdDVlNOZEYzRWoxcExXalRCcWhveHE?oc=5) ⭐️ 6.0/10
+### [Humane 失败复盘在 Hacker News 引发讨论：AI 硬件的教训集中于产品与交付](https://www.yanirnulman.com/humane) ⭐️ 6.0/10
 
-财新发表一篇专访，标题为《AI 企业出海 谁在买单，难点何在？》，议题指向中国 AI 企业拓展海外市场时由谁付费，以及业务落地的主要障碍。当前可获取的条目仅含标题，没有正文，也没有受访者身份、具体案例或数据，上述议题的具体内容和结论尚未核实。
+2026 年 12 月 29 日，Hacker News 用户分享了一篇题为《Humane》的复盘文章，回顾 Humane 的失败并总结产品、交付与商业模式上的教训；该条目未附正文，讨论主要集中在评论区。可核实的结果是，Humane 于 2025 年 2 月宣布关闭 AI Pin 业务，并将大部分资产以 1.16 亿美元出售给 HP。评论者认为，其教训在于产品上市过早、软件与续航未达到可用标准，以及应“卖结果而非卖 AI 技术”，这些属于社区观点。
 
-rss · 商业趋势 · 新闻检索 · 12月28日 04:38
+hackernews · jxmorris12 · 12月29日 01:13 · [社区讨论](https://news.ycombinator.com/item?id=51097400)
 
-**标签**: `#AI出海`, `#商业化`, `#企业战略`, `#财新`, `#仅标题待核实`
+**「产品背景」** 在产品层面，The Verge 与 Engadget 的评测此前已指出，AI Pin 存在续航时间短、使用中频繁过热等问题。
+
+**「影响与含义」** 对 AI 硬件创业者而言，这次复盘的现实含义在于：当设备高度依赖云端服务与订阅收入时，端侧体验不达标会同时削弱客户留存与商业模式的可行性；这一判断属于条件性推断。评论中的“卖结果而非技术”也提示，客户需求通常围绕生活场景而非 AI 本身，这类观点尚待更多一手证据验证。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.cnet.com/tech/mobile/humanes-ai-pin-failed-because-it-ignored-what-was-already-in-our-pockets/">Humane &#x27;s AI Pin Failed Because It Ignored What Was... - CNET</a></li>
+<li><a href="https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/">Humane&#x27;s AI Pin is dead, as HP buys startup&#x27;s assets for ...</a></li>
+<li><a href="https://www.reuters.com/markets/deals/ai-startup-humane-wind-down-wearable-pin-business-sell-assets-hp-2025-02-19/">AI startup Humane to wind down wearable pin business, sell ...</a></li>
+<li><a href="https://www.theverge.com/24126502/humane-ai-pin-review">Humane AI Pin review : the post-smartphone future... | The Verge</a></li>
+<li><a href="https://www.engadget.com/the-humane-ai-pin-is-the-solution-to-none-of-technologys-problems-120002469.html">Engadget&#x27;s in-depth review of the Humane AI Pin wearable.</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Humane`, `#AI硬件`, `#创业复盘`, `#产品市场契合`, `#商业模式`
 
 ---
 
